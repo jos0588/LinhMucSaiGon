@@ -12,3 +12,5 @@
 
 /* v1.6 */
 .stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat-readonly{cursor:default}.parish-name{border:0;background:transparent;padding:0;color:var(--green);font-weight:700;text-align:left;font-size:inherit;text-decoration:underline;text-underline-offset:3px}.parish-name:hover{color:#a1813e}.anniversary-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;padding:13px 0;width:100%;background:white;border-bottom:1px solid var(--line);text-align:left;font-size:14px}.anniversary-line:last-child{border-bottom:0}.anniversary-line>span:first-child{font-variant-numeric:tabular-nums;min-width:88px}.anniversary-line>strong{color:var(--green);font-size:13px}.calendar-selected{padding-top:12px}.cal-match .avatar{width:48px;height:56px;min-width:48px}.memorial-filters select:not([hidden]){flex:1 1 0}@media(max-width:850px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{min-height:70px}.anniversary-line{font-size:13px}.anniversary-line>span:last-child{flex-basis:100%}}
+
+.missing-parish-link{color:inherit;text-decoration:underline;text-underline-offset:2px}.priest-open[role=group]{cursor:pointer}
