@@ -1,0 +1,1 @@
+{"name":"linh-muc-sai-gon","version":"1.6.0","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node tests/navigation.cjs && python3 tests/verify.py","build":"python3 build-worker.py"},"engines":{"node":">=22"}}
