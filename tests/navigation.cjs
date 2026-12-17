@@ -35,6 +35,8 @@ assert(ageYears({birth_year:null})===null);
 console.log('PASS: age at birthday, year-only, deceased age at death, missing data');
 assert(cardPlace({parish:'Hà Đông',deanery:'Xóm Mới',local:{parish:'Nơi khác'}})==='Nơi khác');
 assert(cardPlace({parish:'Hà Đông'})==='Hà Đông');
+assert(cardPlace(priests.find(p=>p.id==='456'))==='Du học 2026');
+assert(cardPlace(priests.find(p=>p.id==='96'))==='Tĩnh dưỡng 2025');
 const unknown={id:'test',name:'Linh mục Giuse Nguyễn Văn An'};
 assert(card(unknown).includes('class="missing-parish-link"'));
 assert(card(unknown).includes(encodeURIComponent('Giuse Nguyễn Văn An Thuyên chuyển linh mục Sài Gòn')));
