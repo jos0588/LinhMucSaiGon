@@ -1,1 +1,1854 @@
-{"deaneries":[{"id":"13","name":"Bình An","head":"Lm. Giuse Đinh Hiền Tiến","count":13},{"id":"4","name":"Chí Hoà","head":"Lm. Gioan B. Nguyễn Ngọc Tân","count":17},{"id":"1","name":"Gia Định","head":"Lm. Giuse Mai Thanh Tùng","count":13},{"id":"7","name":"Gò Vấp","head":"Lm. Giuse Trần Anh Thụ","count":11},{"id":"9","name":"Hóc Môn","head":"Lm. Đa Minh Nguyễn Trung Kiên","count":20},{"id":"12","name":"Phú Nhuận","head":"Lm. Giuse M. Lê Quốc Thăng","count":9},{"id":"5","name":"Phú Thọ","head":"Lm. Gioan B. Vũ Mạnh Hùng","count":15},{"id":"10","name":"Sài Gòn - Chợ Quán","head":"Lm. Gabriel Trịnh Công Chánh","count":17},{"id":"11","name":"Tân Định","head":"Lm. Phaolô Nguyễn Quốc Hưng","count":11},{"id":"6","name":"Tân Sơn Nhì","head":"Lm. Phêrô Phan Khắc Triển","count":18},{"id":"2","name":"Thủ Đức","head":"Lm. Gioakim Trần Văn Hương","count":12},{"id":"3","name":"Thủ Thiêm","head":"Lm. Phêrô Nguyễn Ngọc Vượng","count":17},{"id":"14","name":"Xóm Chiếu","head":"Lm. Giuse M. Phạm Hồng Thái","count":13},{"id":"8","name":"Xóm Mới","head":"Lm. Vinh Sơn Nguyễn Minh Huấn","count":15}],"parishes":[{"id":"1","name":"Bình An","deanery":"Bình An","address":"2287 Phạm Thế Hiển, P. Bình Đông (2287 Phạm Thế Hiển, Phường 6, Quận 8, TP. HCM)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-an-1"},{"id":"2","name":"Bình An Thượng","deanery":"Bình An","address":"2903 Phạm Thế Hiển, P. Bình Đông (2903 Phạm Thế Hiển, P.7, Q.8, TPHCM)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-an-thuong-2"},{"id":"3","name":"Bình Đông","deanery":"Bình An","address":"119 Bến Mễ Cốc, P. Phú Định (119 Bến Mễ Cốc, Phường 15, Quận 8, TP. Hồ Chí Minh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-dong-3"},{"id":"4","name":"Bình Hưng","deanery":"Bình An","address":"A24/09, Quốc lộ 50, Ấp 1, Xã Bình Hưng, TP. Hồ Chí Minh (A24/09, Quốc lộ 50, Ấp 1, Xã Bình Hưng, Huyện Bình Chánh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-hung-4"},{"id":"5","name":"Bình Minh","deanery":"Bình An","address":"132/69B Bến Bình Đông, phường Phú Định, TP. Hồ Chí Minh (132/69B Bến Bình Đông, P.14, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-minh-5"},{"id":"6","name":"Bình Sơn","deanery":"Bình An","address":"3012 Phạm Thế Hiển, phường Bình Đông, TP. Hồ Chí Minh (3012 Phạm Thế Hiển, P.7,Q. 8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-son-6"},{"id":"7","name":"Bình Thái","deanery":"Bình An","address":"1755 Phạm Thế Hiển, phường Bình Đông, TP. Hồ Chí Minh (1755 Phạm Thế Hiển, P.6, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thai-7"},{"id":"8","name":"Bình Thuận","deanery":"Bình An","address":"3131 Phạm Thế Hiển, phường Bình Đông, TP. Hồ Chí Minh (3131 Phạm Thế Hiển, P.7, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thuan-8"},{"id":"9","name":"Bình Xuyên","deanery":"Bình An","address":"68 Dương Bá Trạc, phường Chánh Hưng, TP. Hồ Chí Minh (68 Dương Bá Trạc, P.2, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-xuyen-9"},{"id":"10","name":"Chánh Hưng","deanery":"Bình An","address":"45 Đường số 15, phường Chánh Hưng, TP. Hồ Chí Minh (45 đường 15, P.4, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chanh-hung-10"},{"id":"11","name":"Hưng Phú","deanery":"Bình An","address":"100-102 Bến Nguyễn Duy, phường Chánh Hưng, TP. Hồ Chí Minh (100-102 Bến Nguyễn Duy, P.9, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hung-phu-11"},{"id":"12","name":"Mông Triệu","deanery":"Bình An","address":"11E Phạm Thế Hiển, phường Chánh Hưng, TP. Hồ Chí Minh (11E Phạm Thế Hiển, Dạ Nam, Cầu chữ Y, P.3, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mong-trieu-12"},{"id":"13","name":"Nam Hải","deanery":"Bình An","address":"277 Phạm Hùng, phường Chánh Hưng, TP. Hồ Chí Minh (277 Phạm Hùng, P.4, Q.8)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-hai-13"},{"id":"638","name":"An Lạc","deanery":"Chí Hoà","address":"15/2 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (15/2 CMT8, P.5. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-lac-638"},{"id":"639","name":"Antôn","deanery":"Chí Hoà","address":"947/13/3 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (947/13/3 CMT8, P.7. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-anton-639"},{"id":"640","name":"Chí Hoà","deanery":"Chí Hoà","address":"149 Bành Văn Trân, phường Tân Sơn Nhất, TP. Hồ Chí Minh (149 Bành Văn Trân P.7. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chi-hoa-640"},{"id":"641","name":"Khiết Tâm","deanery":"Chí Hoà","address":"28 Long Hưng, phường Tân Sơn Nhất, TP. Hồ Chí Minh (28 Long Hưng, P.7. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-khiet-tam-641"},{"id":"642","name":"Lộc Hưng","deanery":"Chí Hoà","address":"58/6 Chấn Hưng, phường Tân Sơn Nhất, TP. Hồ Chí Minh (58/6 Chấn Hưng, P.6, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-loc-hung-642"},{"id":"643","name":"Mẫu Tâm","deanery":"Chí Hoà","address":"389 Hoàng Văn Thụ, phường Tân Sơn Nhất, TP. Hồ Chí Minh (389 Hoàng Văn Thụ, P.2. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mau-tam-643"},{"id":"644","name":"Nam Hoà","deanery":"Chí Hoà","address":"35/40/9 đường Đất Thánh, phường Tân Sơn Nhất, TP. Hồ Chí Minh (35/40/9 đường Đất Thánh, P.6. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-hoa-644"},{"id":"645","name":"Nam Thái","deanery":"Chí Hoà","address":"168/50 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (168/50 CMT8, P.5. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-thai-645"},{"id":"646","name":"Nghĩa Hoà","deanery":"Chí Hoà","address":"25/18 Nghĩa Hòa, phường Tân Sơn Nhất, TP. Hồ Chí Minh (25/18 Nghĩa Hoà, P.6. Q Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nghia-hoa-646"},{"id":"647","name":"Sao Mai","deanery":"Chí Hoà","address":"130/54 Nghĩa Phát, phường Tân Sơn Nhất, TP. Hồ Chí Minh (130/54 Nghĩa Phát, P.7. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-sao-mai-647"},{"id":"649","name":"Tân Chí Linh","deanery":"Chí Hoà","address":"6/25 Phạm Văn Hai, phường Tân Sơn Nhất, TP. Hồ Chí Minh (6/25 Phạm Văn Hai, P.3. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-chi-linh-649"},{"id":"648","name":"Tân Dân","deanery":"Chí Hoà","address":"8/23 Nguyễn Đình Khơi, phường Tân Sơn Nhất, TP. Hồ Chí Minh (8/23 Nguyễn Đình Khơi, P.4. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-dan-648"},{"id":"650","name":"Tân Sa Châu","deanery":"Chí Hoà","address":"387 Lê Văn Sỹ, phường Tân Sơn Nhất, TP. Hồ Chí Minh (387 Lê Văn Sỹ, P.2. Q Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-sa-chau-650"},{"id":"651","name":"Thái Hoà","deanery":"Chí Hoà","address":"986/55 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (986/55 CMT8, P.5. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thai-hoa-651"},{"id":"652","name":"Vinh Sơn - Nghĩa Hoà","deanery":"Chí Hoà","address":"155 Nghĩa Phát, phường Tân Sơn Nhất, TP. Hồ Chí Minh (155 Nghĩa Phát, P.6. Q Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-son-nghia-hoa-652"},{"id":"653","name":"Vinh Sơn - Ông Tạ","deanery":"Chí Hoà","address":"154/333 Phạm Văn Hai, phường Tân Sơn Nhất, TP. Hồ Chí Minh (154/333 Phạm Văn Hai, P.3. Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-son-ong-ta-653"},{"id":"654","name":"Xây Dựng","deanery":"Chí Hoà","address":"15 Bành Văn Trân, Phường Tân Hòa (Q. Tân Bình cũ)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xay-dung-654"},{"id":"667","name":"Bình Hòa","deanery":"Gia Định","address":"93/9 Nơ Trang Long, phường Bình Lợi Trung, TP. Hồ Chí Minh (93/9 Nơ Trang Long, P.11, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-hoa-667"},{"id":"655","name":"Bình Lợi","deanery":"Gia Định","address":"430 Bình Lợi, phường Bình Thạnh, TP. Hồ Chí Minh (430 Bình Lợi, P.13. Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-loi-655"},{"id":"656","name":"Chính Lộ","deanery":"Gia Định","address":"45/4N Điện Biên Phủ, phường Gia Định, TP. Hồ Chí Minh (45/4N Điện Biên Phủ, P.15, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chinh-lo-656"},{"id":"657","name":"Đức Mẹ Vô Nhiễm","deanery":"Gia Định","address":"4Bis Hoàng Hoa Thám, phường Gia Định, TP. Hồ Chí Minh (4bis Hoàng Hoa Thám, P.7. Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-me-vo-nhiem-657"},{"id":"658","name":"Gia Định","deanery":"Gia Định","address":"280 Bùi Hữu Nghĩa, phường Gia Định, TP. Hồ Chí Minh (280 Bùi Hữu Nghĩa, P.2, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-gia-dinh-658"},{"id":"659","name":"Hàng Xanh","deanery":"Gia Định","address":"76 Bạch Đằng, phường Bình Thạnh, TP. Hồ Chí Minh (76 Bạch Đằng, P.24, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hang-xanh-659"},{"id":"660","name":"Hiển Linh","deanery":"Gia Định","address":"5GH Ngô Tất Tố, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (5GH Ngô Tất Tố, P.22, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hien-linh-660"},{"id":"661","name":"Mông Triệu","deanery":"Gia Định","address":"78 Nguyễn Cửu Vân, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (78 Nguyễn Cửu Vân, P.17, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mong-trieu-661"},{"id":"662","name":"Phú Hiền","deanery":"Gia Định","address":"214/57Bis Vạn Kiếp, phường Gia Định, TP. Hồ Chí Minh (214/57bis Vạn Kiếp, P.3, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hien-662"},{"id":"663","name":"Thanh Đa","deanery":"Gia Định","address":"801/67 Xô Viết Nghệ Tĩnh, phường Bình Thạnh, TP. Hồ Chí Minh (801/67 XVNT, P.26, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-da-663"},{"id":"668","name":"Thánh Martinô","deanery":"Gia Định","address":"153 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (153 Xô Viết Nghệ Tĩnh, P.17, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-martino-668"},{"id":"969","name":"Thánh Nguyễn Duy Khang","deanery":"Gia Định","address":"195/29 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (195/29 Xô Viết Nghệ Tĩnh, P. 17, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-nguyen-duy-khang-969"},{"id":"665","name":"Thánh Tịnh","deanery":"Gia Định","address":"47/57 Nguyễn Văn Đậu, phường Bình Thạnh, TP. Hồ Chí Minh (47/57 Nguyễn Văn Đậu, P.6, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-tinh-665"},{"id":"666","name":"Thị Nghè","deanery":"Gia Định","address":"22B Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (22B Xô Viết Nghệ Tĩnh, P.19, Q. Bình Thạnh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thi-nghe-666"},{"id":"670","name":"Bác Ái","deanery":"Gò Vấp","address":"254 Nguyễn Thượng Hiền, Phường Hạnh Thông, TP. HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bac-ai-670"},{"id":"671","name":"Bến Cát","deanery":"Gò Vấp","address":"220 Dương Quảng Hàm, phường An Nhơn, Thành phố Hồ Chí Minh (220 Dương Quảng Hàm, Phường 5, Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ben-cat-671"},{"id":"672","name":"Bến Hải","deanery":"Gò Vấp","address":"332/60 Dương Quảng Hàm, phường An Nhơn, Thành phố Hồ Chí Minh (332/60 Dương Quảng Hàm, P.5, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ben-hai-672"},{"id":"673","name":"Đức Tin","deanery":"Gò Vấp","address":"112/11 Phan Văn Trị, phường Gò Vấp, Thành phố Hồ Chí Minh (112/11 Phan Văn Trị, P.10, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-tin-673"},{"id":"674","name":"Gò Vấp","deanery":"Gò Vấp","address":"45 Nguyễn Văn Bảo, phường Hạnh Thông, Thành phố Hồ Chí Minh (45 Nguyễn Văn Bảo, P.4, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-go-vap-674"},{"id":"669","name":"Hạnh Thông Tây","deanery":"Gò Vấp","address":"53/7 Quang Trung, phường Thông Tây Hội, Thành phố Hồ Chí Minh (53/7 Quang Trung, P.11, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hanh-thong-tay-669"},{"id":"676","name":"Hòa Bình","deanery":"Gò Vấp","address":"95/645 Nguyễn Kiệm, phường Hạnh Thông, Thành phố Hồ Chí Minh (95/645 Nguyễn Kiệm, P.3, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoa-binh-676"},{"id":"677","name":"Mân Côi","deanery":"Gò Vấp","address":"90 Nguyễn Thái Sơn, phường Hạnh Thông, Thành phố Hồ Chí Minh (90 Nguyễn Thái Sơn, P.3, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-man-coi-677"},{"id":"678","name":"Thánh Giuse","deanery":"Gò Vấp","address":"36 Nguyễn Du, phường Hạnh Thông, Thành phố Hồ Chí Minh (36 Nguyễn Du, P.7, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-678"},{"id":"675","name":"Vĩnh Hiệp","deanery":"Gò Vấp","address":"52/382E Quang Trung, phường An Hội Tây, Thành phố Hồ Chí Minh (52/382E Quang Trung, P.12, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-hiep-675"},{"id":"679","name":"Xóm Thuốc","deanery":"Gò Vấp","address":"213 Quang Trung, phường Gò Vấp, Thành phố Hồ Chí Minh (213 Quang Trung, P.10, Q. Gò Vấp)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xom-thuoc-679"},{"id":"681","name":"Bà Điểm","deanery":"Hóc Môn","address":"10/8 Ấp Trung Lân, xã Bà Điểm, Thành phố Hồ Chí Minh (10/8 Ấp Trung Lân, Bà Điểm)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ba-diem-681"},{"id":"680","name":"Ba Thôn","deanery":"Hóc Môn","address":"5/6 Hà Huy Giáp, phường An Phú Đông, Thành phố Hồ Chí Minh (5/6 Hà Huy Giáp, P.Thạnh Lộc, Quận 12)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ba-thon-680"},{"id":"682","name":"Bạch Đằng","deanery":"Hóc Môn","address":"591A Nguyễn Ảnh Thủ, phường Trung Mỹ Tây, Thành phố Hồ Chí Minh (591A Nguyễn Ảnh Thủ, P.Trung Mỹ Tây)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bach-dang-682"},{"id":"683","name":"Bùi Môn","deanery":"Hóc Môn","address":"4/2 Ấp Tân Tiến, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (4/2 Ấp Tân Tiến, Xuân Thới Đông)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bui-mon-683"},{"id":"684","name":"Cầu Lớn","deanery":"Hóc Môn","address":"1E Đặng Công Bỉnh, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (1E, Đặng Công Bỉnh, Xuân Thới Sơn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cau-lon-684"},{"id":"685","name":"Châu Nam","deanery":"Hóc Môn","address":"76/8 Thống Nhất 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (76/8 Thống Nhất 2, Tân Thới Nhì)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chau-nam-685"},{"id":"686","name":"Chợ Cầu","deanery":"Hóc Môn","address":"30/7 Nguyễn Văn Quá, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh (30/7 Nguyễn Văn Quá, Đông Hưng Thuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cho-cau-686"},{"id":"687","name":"Đông Quang","deanery":"Hóc Môn","address":"35 Khu phố 5, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh (35 KP.5, Đông Hưng Thuận 2)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dong-quang-687"},{"id":"688","name":"Hóc Môn","deanery":"Hóc Môn","address":"5/15C đường Lê Thị Hà, xã Hóc Môn, Thành phố Hồ Chí Minh (5/15C đường Lê Thị Hà, Tổ 68, KP.8, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoc-mon-688"},{"id":"689","name":"Lạc Quang","deanery":"Hóc Môn","address":"51/5 Lạc Quang, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh (51/5 Lạc Quang, KP.2, Tân Thới Nhất)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-lac-quang-689"},{"id":"973","name":"Mỹ Hòa","deanery":"Hóc Môn","address":"14/4A đường Thương Mại 1, ấp Mỹ Hòa 1, xã Bà Điểm, Thành phố Hồ Chí Minh (14/4A, đường Thương Mại 1, ấp Mỹ Hòa 1, xã Trung Chánh, huyện Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-my-hoa-973"},{"id":"690","name":"Nam Hưng","deanery":"Hóc Môn","address":"53/7 Thống Nhất 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (53/7 Thống Nhất 2, Tân Thới Nhì)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-hung-690"},{"id":"691","name":"Tân Đông","deanery":"Hóc Môn","address":"8/10A Ấp 4, xã Đông Thạnh, Thành phố Hồ Chí Minh (8/10A Ấp 4, Xã Đông Thạnh, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-dong-691"},{"id":"692","name":"Tân Hiệp","deanery":"Hóc Môn","address":"2/1 Ấp Tân Thới 3, xã Hóc Môn, Thành phố Hồ Chí Minh (2/1 Ấp Tân Thới 3, Tân Hiệp, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hiep-692"},{"id":"693","name":"Tân Hưng","deanery":"Hóc Môn","address":"1C Khu phố 1, phường Tân Thới Hiệp, Thành phố Hồ Chí Minh (1C Khu phố I, P.Tân Thới Hiệp, Q12)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hung-693"},{"id":"694","name":"Tân Mỹ","deanery":"Hóc Môn","address":"K.18, Ấp Mỹ Hòa 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (K.18, Ấp Mỹ Hoà 2, Xuân Thới Đông, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-my-694"},{"id":"695","name":"Tân Quy","deanery":"Hóc Môn","address":"1/1 Bùi Công Trừng, Ấp 2, xã Đông Thạnh, Thành phố Hồ Chí Minh (1/1 Bùi Công Trừng, Ấp 2, Xã Nhị Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-quy-695"},{"id":"696","name":"Tân Thịnh","deanery":"Hóc Môn","address":"4/33A Ấp Nhị Tân 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (4/33A Ấp Nhị Tân 2, Tân Thới Nhì, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-thinh-696"},{"id":"697","name":"Trung Chánh","deanery":"Hóc Môn","address":"103/5 Ấp Trung Chánh 1, xã Bà Điểm, Thành phố Hồ Chí Minh (103/5 Ấp Trung Chánh 1, Xã Trung Chánh, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-chanh-697"},{"id":"698","name":"Trung Mỹ Tây","deanery":"Hóc Môn","address":"40/4 Trung Mỹ Tây, phường Trung Mỹ Tây, Thành phố Hồ Chí Minh (40/4 Trung Mỹ Tây, Xã Trung Chánh, Hóc Môn)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-my-tay-698"},{"id":"715","name":"Đa Minh","deanery":"Phú Nhuận","address":"190 Lê Văn Sỹ, phường Phú Nhuận, Thành phố Hồ Chí Minh (190 Lê Văn Sỹ, P.10, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-da-minh-715"},{"id":"716","name":"Phát Diệm","deanery":"Phú Nhuận","address":"485 Nguyễn Kiệm, phường Đức Nhuận, Thành phố Hồ Chí Minh (485 Nguyễn Kiệm, P.9, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phat-diem-716"},{"id":"717","name":"Phú Hải","deanery":"Phú Nhuận","address":"69 Cô Giang, phường Cầu Kiệu, Thành phố Hồ Chí Minh (69 Cô Giang, P.1, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hai-717"},{"id":"718","name":"Phú Hạnh","deanery":"Phú Nhuận","address":"121 Phan Đăng Lưu, phường Cầu Kiệu, Thành phố Hồ Chí Minh (121 Phan Đăng Lưu, P.7, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hanh-718"},{"id":"719","name":"Phú Lộc","deanery":"Phú Nhuận","address":"109–111–113 Duy Tân, phường Cầu Kiệu, Thành phố Hồ Chí Minh (109 - 111 - 113 Duy Tân, P.15, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-loc-719"},{"id":"720","name":"Phú Nhuận","deanery":"Phú Nhuận","address":"91 Hoàng Văn Thụ, phường Phú Nhuận, Thành phố Hồ Chí Minh (91 Hoàng Văn Thụ, P.8, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-nhuan-720"},{"id":"721","name":"Phú Quý","deanery":"Phú Nhuận","address":"130 Cao Thắng, phường Phú Nhuận, Thành phố Hồ Chí Minh (130 Cao Thắng, P.17, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-quy-721"},{"id":"722","name":"Tân Hòa","deanery":"Phú Nhuận","address":"525/92 Huỳnh Văn Bánh, phường Phú Nhuận, Thành phố Hồ Chí Minh (525/92 Huỳnh Văn Bánh, P.14, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hoa-722"},{"id":"723","name":"Thánh Mẫu","deanery":"Phú Nhuận","address":"129 Nguyễn Công Hoan, phường Cầu Kiệu, Thành phố Hồ Chí Minh (129 Nguyễn Công Hoan, P.7, Q. Phú Nhuận)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-mau-723"},{"id":"849","name":"Bắc Hà","deanery":"Phú Thọ","address":"419 Lý Thái Tổ, phường Vườn Lài, Thành phố Hồ Chí Minh (419 Lý Thái Tổ, P.9, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bac-ha-849"},{"id":"850","name":"Bình Thới","deanery":"Phú Thọ","address":"161D/106/10 Lạc Long Quân, phường Bình Thới, Thành phố Hồ Chí Minh (161D/106/10 Lạc Long Quân, P.3, Q. 11)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thoi-850"},{"id":"851","name":"Đồng Tiến","deanery":"Phú Thọ","address":"54 Thành Thái, phường Hòa Hưng, Thành phố Hồ Chí Minh (54 Thành Thái, P.12, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dong-tien-851"},{"id":"852","name":"Hòa Hưng","deanery":"Phú Thọ","address":"104 Tô Hiến Thành, phường Hòa Hưng, Thành phố Hồ Chí Minh (104 Tô Hiến Thành, P.15, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoa-hung-852"},{"id":"853","name":"Phú Bình","deanery":"Phú Thọ","address":"423 Lạc Long Quân, phường Hòa Bình, Thành phố Hồ Chí Minh (423 Lạc Long Quân, P.5, Q. 11)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-binh-853"},{"id":"854","name":"Phú Hòa","deanery":"Phú Thọ","address":"19/2 Hoàng Xuân Nhị, phường Tân Phú, Thành phố Hồ Chí Minh (19/2 Hoàng Xuân Nhị, P.Phú Trung, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hoa-854"},{"id":"855","name":"Tân Phú Hòa","deanery":"Phú Thọ","address":"173/45/51 Khuông Việt, phường Tân Phú, Thành phố Hồ Chí Minh (173/45/51 Khuông Việt, P.Phú Trung, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-phu-hoa-855"},{"id":"856","name":"Tân Phước","deanery":"Phú Thọ","address":"245 Nguyễn Thị Nhỏ, phường Tân Hòa, Thành phố Hồ Chí Minh (245 Nguyễn Thị Nhỏ, P.9, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-phuoc-856"},{"id":"857","name":"Tân Trang","deanery":"Phú Thọ","address":"32 Tân Xuân, phường Tân Hòa, Thành phố Hồ Chí Minh (32 Tân Xuân, P.8, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-trang-857"},{"id":"860","name":"Thăng Long","deanery":"Phú Thọ","address":"84/80 Tôn Thất Hiệp, phường Phú Thọ, Thành phố Hồ Chí Minh (84/80 Tôn Thất Hiệp, P.13, Q. 11)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thang-long-860"},{"id":"863","name":"Thánh Giuse","deanery":"Phú Thọ","address":"666/14/11 đường 3 Tháng 2, phường Diên Hồng, Thành phố Hồ Chí Minh (666/14/11 đường 3/2, P.14, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-863"},{"id":"859","name":"Thánh Phaolô","deanery":"Phú Thọ","address":"352 Lê Hồng Phong, phường Vườn Lài, Thành phố Hồ Chí Minh (352 Lê Hồng Phong, P.1, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phaolo-859"},{"id":"858","name":"Tống Viết Bường","deanery":"Phú Thọ","address":"J10 Hương Giang, phường Hòa Hưng, Thành phố Hồ Chí Minh (J10 Hương Giang, P.15, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tong-viet-buong-858"},{"id":"861","name":"Vĩnh Hoà","deanery":"Phú Thọ","address":"86/75 Ông Ích Khiêm, phường Hòa Bình, Thành phố Hồ Chí Minh (86/75 Ông Ích Khiêm, P.5, Q. 11)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-hoa-861"},{"id":"862","name":"Vinh Sơn Phaolô","deanery":"Phú Thọ","address":"423–425 đường 3 Tháng 2, phường Diên Hồng, Thành phố Hồ Chí Minh (423-425 đường 3/2, P.10, Q. 10)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-son-phaolo-862"},{"id":"699","name":"An Bình","deanery":"Sài Gòn - Chợ Quán","address":"4 An Bình, phường Chợ Quán, Thành phố Hồ Chí Minh (4 An Bình, P.5, Q. 5)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-binh-699"},{"id":"706","name":"Antôn Cầu Ông Lãnh","deanery":"Sài Gòn - Chợ Quán","address":"18 Phan Văn Trường, Phường Bến Thành, Thành phố Hồ Chí Minh (Địa chỉ cũ: 18 Phan Văn Trường, Cầu Ông Lãnh, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-anton-cau-ong-lanh-706"},{"id":"707","name":"Bàn Cờ","deanery":"Sài Gòn - Chợ Quán","address":"48 Nguyễn Thiện Thuật, phường Bàn Cờ, Thành phố Hồ Chí Minh (48 Nguyễn Thiện Thuật, P.2, Q. 3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ban-co-707"},{"id":"700","name":"Bình Phước","deanery":"Sài Gòn - Chợ Quán","address":"634 Phạm Văn Chí, phường Bình Tiên, Thành phố Hồ Chí Minh (634 Phạm Văn Chí, P.8, Q. 6)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-phuoc-700"},{"id":"708","name":"Cầu Kho","deanery":"Sài Gòn - Chợ Quán","address":"31 Trần Đình Xu, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh (31 Trần Đình Xu, P.Cầu Kho, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cau-kho-708"},{"id":"705","name":"Chánh Tòa","deanery":"Sài Gòn - Chợ Quán","address":"1 Công xã Paris, phường Sài Gòn, Thành phố Hồ Chí Minh (1 Công xã Paris, P.Bến Nghé, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chanh-toa-705"},{"id":"709","name":"Chợ Đũi","deanery":"Sài Gòn - Chợ Quán","address":"1 Tôn Thất Tùng, phường Bến Thành, Thành phố Hồ Chí Minh (1 Tôn Thất Tùng, P. Bến Thành)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cho-dui-709"},{"id":"701","name":"Chợ Quán","deanery":"Sài Gòn - Chợ Quán","address":"120 Trần Bình Trọng, phường Chợ Quán, Thành phố Hồ Chí Minh (120 Trần Bình Trọng, P.2, Q. 5)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cho-quan-701"},{"id":"942","name":"Chúa Hiển Linh","deanery":"Sài Gòn - Chợ Quán","address":"38 Kinh Dương Vương, phường Phú Lâm, Thành phố Hồ Chí Minh (38 Kinh Dương Vương, P.13, Q. 6)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chua-hien-linh-942"},{"id":"972","name":"Đại Chủng Viện Thánh Giuse","deanery":"Sài Gòn - Chợ Quán","address":"6 Tôn Đức Thắng, phường Sài Gòn, Thành phố Hồ Chí Minh (6 Tôn Đức Thắng P. Bến Nghé Q.1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dai-chung-vien-thanh-giuse-972"},{"id":"710","name":"Đức Bà Fatima","deanery":"Sài Gòn - Chợ Quán","address":"212B/1A Nguyễn Trãi, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh (212B/1A Nguyễn Trãi, P.Nguyễn Cư Trinh, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-ba-fatima-710"},{"id":"711","name":"Đức Bà Hoà Bình","deanery":"Sài Gòn - Chợ Quán","address":"26A Nguyễn Thái Bình, phường Bến Thành, Thành phố Hồ Chí Minh (26A Nguyễn Thái Bình, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-ba-hoa-binh-711"},{"id":"702","name":"Jeanne d'Arc","deanery":"Sài Gòn - Chợ Quán","address":"116A Hùng Vương, phường Chợ Lớn, Thành phố Hồ Chí Minh (116A Hùng Vương, P.9, Q. 5)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-jeanne-d-arc-702"},{"id":"712","name":"Mạc ty Nho","deanery":"Sài Gòn - Chợ Quán","address":"16A Nguyễn Thị Minh Khai, phường Sài Gòn, Thành phố Hồ Chí Minh (16A Nguyễn Thị Minh Khai, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mac-ty-nho-712"},{"id":"703","name":"Mai Khôi","deanery":"Sài Gòn - Chợ Quán","address":"666/66 Võ Văn Kiệt, phường Chợ Quán, Thành phố Hồ Chí Minh (666/66 Võ Văn Kiệt Phường 01 Quận 5 (số cũ: 48/39 Bến Hàm Tử))","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mai-khoi-703"},{"id":"713","name":"Phanxicô Đakao","deanery":"Sài Gòn - Chợ Quán","address":"50 Nguyễn Đình Chiểu, phường Sài Gòn, Thành phố Hồ Chí Minh (50 Nguyễn Đình Chiểu, P.Đakao, Q. 1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phanxico-dakao-713"},{"id":"704","name":"Thánh Phanxicô Xaviê","deanery":"Sài Gòn - Chợ Quán","address":"25 Học Lạc, phường Chợ Lớn, Thành phố Hồ Chí Minh (25 Học Lạc, P.14, Q. 5)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phanxico-xavie-704"},{"id":"971","name":"Trung tâm Mục vụ","deanery":"Sài Gòn - Chợ Quán","address":"6bis Tôn Đức Thắng, phường Sài Gòn, Thành phố Hồ Chí Minh (6bis Tôn Đức Thắng P. Bến Nghé Q.1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-tam-muc-vu-971"},{"id":"714","name":"Vườn Chuối","deanery":"Sài Gòn - Chợ Quán","address":"205/51 Cách Mạng Tháng Tám, phường Xuân Hòa, Thành phố Hồ Chí Minh (205/51 Cách Mạng Tháng Tám, P.4, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vuon-chuoi-714"},{"id":"944","name":"An Phú","deanery":"Tân Định","address":"205/45 Trần Văn Đang, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (205/45 Trần Văn Đang, P.11, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-phu-944"},{"id":"945","name":"Bùi Phát","deanery":"Tân Định","address":"453/105KC Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (453/105KC Lê Văn Sỹ, P.12, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bui-phat-945"},{"id":"946","name":"Công Lý","deanery":"Tân Định","address":"489 Hoàng Sa, phường Xuân Hòa, Thành phố Hồ Chí Minh (489 Hoàng Sa, Phường Võ thị Sáu, Quận 3, TP HCM (số cũ: 62/147A Lý Chính Thắng, P8, Q3))","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cong-ly-946"},{"id":"947","name":"Đức Mẹ Hằng Cứu Giúp","deanery":"Tân Định","address":"38 Kỳ Đồng, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (38 Kỳ Đồng, P.9, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-me-hang-cuu-giup-947"},{"id":"948","name":"Mai Khôi","deanery":"Tân Định","address":"44 Tú Xương, phường Xuân Hòa, Thành phố Hồ Chí Minh (44 Tú Xương, P.7, Q. 3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mai-khoi-948"},{"id":"949","name":"Tân Định","deanery":"Tân Định","address":"289 Hai Bà Trưng, phường Xuân Hòa, Thành phố Hồ Chí Minh (289 Hai Bà Trưng, P.8, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-dinh-949"},{"id":"950","name":"Thánh Gia","deanery":"Tân Định","address":"18/2 Trần Quý Khoách, phường Tân Định, Thành phố Hồ Chí Minh. (18/2 Trần Quý Khoách, Tân Định, Q.1)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-gia-950"},{"id":"954","name":"Thánh Gioan Phaolô II","deanery":"Tân Định","address":"91/10-12 Trần Quang Diệu, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (91/10-12 Trần Quang Diệu, P.13, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-gioan-phaolo-ii-954"},{"id":"951","name":"Thánh Phaolô 3","deanery":"Tân Định","address":"262/14 Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (262/14 Lê Văn Sỹ, P.14, Q. 3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phaolo-3-951"},{"id":"952","name":"Vườn Xoài","deanery":"Tân Định","address":"413 Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (413 Lê Văn Sỹ, P.12, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vuon-xoai-952"},{"id":"953","name":"Xóm Lách","deanery":"Tân Định","address":"134/109/18A Lý Chính Thắng, phường Xuân Hòa, Thành phố Hồ Chí Minh (134/109/18A Lý Chính Thắng, P.7, Q.3)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xom-lach-953"},{"id":"908","name":"Bình Chánh","deanery":"Tân Sơn Nhì","address":"C5/1 Ấp 3, đường Trịnh Như Khuê, xã Bình Chánh, Thành phố Hồ Chí Minh (C5/1 Ấp 3, Trịnh Như Khuê, Xã Bình Chánh, Huyện Bình Chánh)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-chanh-908"},{"id":"909","name":"Bình Thuận","deanery":"Tân Sơn Nhì","address":"722 Tân Kỳ Tân Quý, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh (722 Tân Kỳ, Tân Quý, Bình Hưng Hoà, Q. Bình Tân)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thuan-909"},{"id":"974","name":"Đắc Lộ","deanery":"Tân Sơn Nhì","address":"97 Trường Chinh, phường Bảy Hiền, Thành phố Hồ Chí Minh (97 Trường Chinh, P.12, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dac-lo-974"},{"id":"976","name":"Giáo họ Giuse - Vĩnh Lộc B","deanery":"Tân Sơn Nhì","address":"111 Đường 6B, xã Vĩnh Lộc, Thành phố Hồ Chí Minh (111 Đường 6B, Xã Vĩnh Lộc B, Huyện Bình Chánh. TP.HCM)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-giao-ho-giuse-vinh-loc-b-976"},{"id":"910","name":"Gò Mây","deanery":"Tân Sơn Nhì","address":"791/2 Lê Trọng Tấn, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh (791/2 Lê Trọng Tấn, Bình Hưng Hoà, Q. Bình Tân)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-go-may-910"},{"id":"913","name":"Hy Vọng","deanery":"Tân Sơn Nhì","address":"69 Phan Huy Ích, phường Tân Sơn, Thành phố Hồ Chí Minh (69 Phan Huy Ích, P.15, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hy-vong-913"},{"id":"912","name":"Nhân Hòa","deanery":"Tân Sơn Nhì","address":"45 Hồ Đắc Di, phường Tây Thạnh, Thành phố Hồ Chí Minh (45 Hồ Đắc Di, P.Tây Thạnh, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nhan-hoa-912"},{"id":"914","name":"Ninh Phát","deanery":"Tân Sơn Nhì","address":"2838 (số cũ 3A62) Trần Văn Giàu, xã Tân Vĩnh Lộc, Tp.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ninh-phat-914"},{"id":"915","name":"Phú Thọ Hòa","deanery":"Tân Sơn Nhì","address":"39 Lương Trúc Đàm, phường Phú Thạnh, Thành phố Hồ Chí Minh (39 Lương Trúc Đàm, P.Hiệp Tân, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-tho-hoa-915"},{"id":"916","name":"Phú Trung","deanery":"Tân Sơn Nhì","address":"1434 Lạc Long Quân, Phường Bảy Hiền, TP. Hồ Chí Minh (1434 Lạc Long Quân, P.11, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-trung-916"},{"id":"924","name":"Tân Châu","deanery":"Tân Sơn Nhì","address":"98/1 Trường Chinh, Phường Bảy Hiền, Thành phố Hồ Chí Minh (98/1 Trường Chinh, P.12, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-chau-924"},{"id":"917","name":"Tân Hương","deanery":"Tân Sơn Nhì","address":"162 Tân Hương, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh (162 Tân Hương, P.Tân Quý, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-huong-917"},{"id":"918","name":"Tân Phú","deanery":"Tân Sơn Nhì","address":"90 Nguyễn Hậu, Phường Phú Thọ Hòa, Thành phố Hồ Chí Minh (90 Nguyễn Hậu, P.Tân Thành, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-phu-918"},{"id":"919","name":"Tân Thái Sơn","deanery":"Tân Sơn Nhì","address":"1 Hoàng Văn Hoè, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh (1 Hoàng Văn Hoè, P.Tân Quý, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-thai-son-919"},{"id":"920","name":"Tân Thành","deanery":"Tân Sơn Nhì","address":"54/19 Nguyễn Hồng Đào, Phường Tân Bình, Thành phố Hồ Chí Minh (54/19 Nguyễn Hồng Đào, P.14, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-thanh-920"},{"id":"921","name":"Tân Việt","deanery":"Tân Sơn Nhì","address":"241bis Trường Chinh, Phường Bảy Hiền, Thành phố Hồ Chí Minh (241bis Trường Chinh, P.12, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-viet-921"},{"id":"925","name":"Thánh Martinô","deanery":"Tân Sơn Nhì","address":"266 Độc Lập, phường Tân Sơn Nhì, Thành phố Hồ Chí Minh (266 Độc Lập, P. Tân Thành, Q. Tân Phú., Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-martino-925"},{"id":"975","name":"Thánh Phanxicô Xaviê","deanery":"Tân Sơn Nhì","address":"151/67/49/9 Liên Khu 4-5, Phường Bình Tân, Thành phố Hồ Chí Minh (151/67/49/9 Liên khu 4-5, Phường Bình Tân, TP.HCM)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phanxico-xavie-975"},{"id":"943","name":"Thánh Phaolô","deanery":"Tân Sơn Nhì","address":"280 Vành Đai Trong, Phường An Lạc, Thành phố Hồ Chí Minh (280 Vành Đai Trong, P.Bình Trị Đông B, Q. Bình Tân)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phaolo-943"},{"id":"922","name":"Thiên Ân","deanery":"Tân Sơn Nhì","address":"179 Lê Niệm, Phường Phú Thạnh, Thành phố Hồ Chí Minh (179 Lê Niệm, P.Phú Thạnh, Q. Tân Phú)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thien-an-922"},{"id":"923","name":"Văn Côi","deanery":"Tân Sơn Nhì","address":"97/41 Nguyễn Tử Nha, Phường Bảy Hiền, Thành phố Hồ Chí Minh (97/41 Nguyễn Tử Nha, P.12, Q. Tân Bình)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-van-coi-923"},{"id":"959","name":"Bình Chiểu","deanery":"Thủ Đức","address":"902/2A Tỉnh lộ 43, Khu phố 1, Phường Tam Bình, Thành phố Hồ Chí Minh (902/2A Tỉnh lộ 43, KP.1, P.Bình Chiểu, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-chieu-959"},{"id":"960","name":"Bình Thọ","deanery":"Thủ Đức","address":"356/20 Võ Văn Ngân, Phường Thủ Đức, Thành phố Hồ Chí Minh (356/20 Võ Văn Ngân, KP.3, P.Bình Thọ, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-tho-960"},{"id":"961","name":"Châu Bình","deanery":"Thủ Đức","address":"470/17 Tỉnh lộ 43, Phường Tam Bình, Thành phố Hồ Chí Minh (470/17 Tỉnh lộ 43, P.Tam Phú, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chau-binh-961"},{"id":"962","name":"Fatima Bình Triệu","deanery":"Thủ Đức","address":"58 Đường số 5, Khu phố 1, Phường Hiệp Bình, Thành phố Hồ Chí Minh (58 đường 5, KP.1, P.Hiệp Bình Chánh, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-fatima-binh-trieu-962"},{"id":"963","name":"Hiển Linh","deanery":"Thủ Đức","address":"19 Đường số 5, Khu phố 2, Phường Linh Xuân, Thành phố Hồ Chí Minh (19 đường 5, KP.2, Linh Trung, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hien-linh-963"},{"id":"957","name":"Khiết Tâm","deanery":"Thủ Đức","address":"15 Đường số 4, Khu phố 4, Phường Tam Bình, Thành phố Hồ Chí Minh (15 đường 4, KP.4, P.Bình Chiểu, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-khiet-tam-957"},{"id":"964","name":"Tam Hà","deanery":"Thủ Đức","address":"66 đường Tam Hà, Phường Tam Bình, Thành phố Hồ Chí Minh (66 đường Tam Hà, P.Tam Phú, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tam-ha-964"},{"id":"965","name":"Tam Hải","deanery":"Thủ Đức","address":"180 Tam Châu, Phường Tam Bình, Thành phố Hồ Chí Minh (180 Tam Châu, KP.2, P.Tam Bình, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tam-hai-965"},{"id":"958","name":"Thánh Nguyễn Duy Khang","deanery":"Thủ Đức","address":"32 Đường số 25, Khu phố 1, Phường Thủ Đức, Thành phố Hồ Chí Minh. (32 đường 25, KP.1, P.Linh Đông, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-nguyen-duy-khang-958"},{"id":"966","name":"Thủ Đức","deanery":"Thủ Đức","address":"51 Võ Văn Ngân, Phường Thủ Đức, Thành phố Hồ Chí Minh (51 Võ Văn Ngân, P.Linh Chiểu, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thu-duc-966"},{"id":"967","name":"Từ Đức","deanery":"Thủ Đức","address":"42 Đường số 4, Khu phố 2, Phường Thủ Đức, Thành phố Hồ Chí Minh (42 đường 4, KP.2, P.Bình Thọ, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tu-duc-967"},{"id":"968","name":"Xuân Hiệp","deanery":"Thủ Đức","address":"54 Đường số 5, Khu phố 4, Phường Linh Xuân, Thành phố Hồ Chí Minh (54 đường 5, KP.4, P.Linh Xuân, Q. Thủ Đức)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xuan-hiep-968"},{"id":"864","name":"Cao Thái","deanery":"Thủ Thiêm","address":"34/17 Vĩnh Thuận, Phường Long Bình, Thành phố Hồ Chí Minh (34/17 Vĩnh Thuận, Phường Long Bình, TP.HCM)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cao-thai-864"},{"id":"865","name":"Công Thành","deanery":"Thủ Thiêm","address":"58 đường 27, Phường Bình Trưng, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cong-thanh-865"},{"id":"866","name":"Long Bình","deanery":"Thủ Thiêm","address":"1259 Nguyễn Xiển, Phường Long Bình, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-long-binh-866"},{"id":"867","name":"Long Đại","deanery":"Thủ Thiêm","address":"Hẻm 82 đường số 2, Phường Long Phước, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-long-dai-867"},{"id":"868","name":"Long Thạnh Mỹ","deanery":"Thủ Thiêm","address":"67 Phan Đạt Đức, Phường Long Bình, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-long-thanh-my-868"},{"id":"869","name":"Minh Đức","deanery":"Thủ Thiêm","address":"10 đường 154, Phường Tăng Nhơn Phú, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-minh-duc-869"},{"id":"870","name":"Mỹ Hòa","deanery":"Thủ Thiêm","address":"136 Đường số 11, Phường Bình Trưng, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-my-hoa-870"},{"id":"871","name":"Phú Hữu","deanery":"Thủ Thiêm","address":"951 Nguyễn Duy Trinh, Phường Long Trường, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-huu-871"},{"id":"872","name":"Tân Đức","deanery":"Thủ Thiêm","address":"618 đường Đỗ Xuân Hợp , Phường Phước Long, TPHCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-duc-872"},{"id":"873","name":"Tân Lập","deanery":"Thủ Thiêm","address":"460 đường 24, Phường Bình Trưng, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-lap-873"},{"id":"874","name":"Thánh Cẩm","deanery":"Thủ Thiêm","address":"12 đường 11, Phường Long Bình, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-cam-874"},{"id":"875","name":"Thánh Gẫm","deanery":"Thủ Thiêm","address":"12 đường 16 Phường Long Bình, TPHCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-gam-875"},{"id":"879","name":"Thánh Giuse Thợ","deanery":"Thủ Thiêm","address":"146/1 đường Nam Hòa, Phường Phước Long, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-tho-879"},{"id":"880","name":"Thánh Linh","deanery":"Thủ Thiêm","address":"9 Đường Đình Phong Phú, Phường Tăng Nhơn Phú, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-linh-880"},{"id":"876","name":"Thánh Tâm","deanery":"Thủ Thiêm","address":"43 Trần Hưng Đạo , Phường Tăng Nhơn Phú, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-tam-876"},{"id":"877","name":"Thiên Thần","deanery":"Thủ Thiêm","address":"600 Võ Nguyên Giáp, Phường An Khánh, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thien-than-877"},{"id":"878","name":"Thủ Thiêm","deanery":"Thủ Thiêm","address":"58 Nguyễn Thiện Thành, Phường An Khánh, TPHCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thu-thiem-878"},{"id":"881","name":"An Phú","deanery":"Xóm Chiếu","address":"Số 62, Đường số 5, Khu dân cư Him Lam, Phường Tân Hưng, Thành phố Hồ Chí Minh (Số 62 Đường số 5, Khu dân cư Him-lam, P. Tân Hưng, Q. 7)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-phu-881"},{"id":"882","name":"An Thới Đông","deanery":"Xóm Chiếu","address":"Ấp An Hòa, Xã An Thới Đông, Thành phố Hồ Chí Minh (Ấp An Hoà, Xã An Thới Đông, Huyện Cần Giờ)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-thoi-dong-882"},{"id":"883","name":"Cần Giờ","deanery":"Xóm Chiếu","address":"183/2 Miễu Nhì, Xã Cần Giờ, Thành phố Hồ Chí Minh (183/2 Miễu Nhì, Xã Cần Thạnh, Huyện Cần Giờ)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-can-gio-883"},{"id":"970","name":"Đồng Hòa","deanery":"Xóm Chiếu","address":"Ấp Đồng Hòa, Xã Cần Giờ, Thành phố Hồ Chí Minh (Ấp Đồng Hòa, xã Long Hòa, H. Cần Giờ)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dong-hoa-970"},{"id":"885","name":"Khánh Hội","deanery":"Xóm Chiếu","address":"136 Tôn Đản, Phường Tôn Đản, Thành phố Hồ Chí Minh (136 Tôn Đản, P.10, Q. 4)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-khanh-hoi-885"},{"id":"886","name":"Mẫu Tâm","deanery":"Xóm Chiếu","address":"102 Phan Huy Thực, Phường Tân Hưng, Thành phố Hồ Chí Minh (102 Phan Huy Thực, P.Tân Kiểng, Q. 7)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mau-tam-886"},{"id":"888","name":"Môi Khôi","deanery":"Xóm Chiếu","address":"295 Huỳnh Tấn Phát, Phường Tân Thuận, Thành phố Hồ Chí Minh (295 Huỳnh Tấn Phát, P.Tân Thuận Đông, Q. 7)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-moi-khoi-888"},{"id":"889","name":"Phú Xuân","deanery":"Xóm Chiếu","address":"6 K.2, Khu phố 6, Đường Huỳnh Tấn Phát, Xã Nhà Bè, TP. Hồ Chí Minh (6 K.2, KP.6, Huỳnh Tấn Phát, Huyện Nhà Bè)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-xuan-889"},{"id":"887","name":"Tắc Rỗi","deanery":"Xóm Chiếu","address":"Số 1, Đường số 1, Khu dân cư Tân Mỹ, Phường Tân Mỹ, TP. Hồ Chí Minh (Số 1, Đường số 1, Khu dân cư Tân Mỹ, P.Tân Phú, Q. 7)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tac-roi-887"},{"id":"884","name":"Thánh Giuse","deanery":"Xóm Chiếu","address":"114B, Ấp Trần Hưng Đạo, Xã Bình Khánh, TP. Hồ Chí Minh (114B Ấp Trần Hưng Đạo, Xã Tam Thôn Hiệp, Huyện Cần Giờ)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-884"},{"id":"890","name":"Thuận Phát","deanery":"Xóm Chiếu","address":"253 Trần Xuân Soạn, Phường Tân Hưng, TP. Hồ Chí Minh (253 Trần Xuân Soạn, P.Tân Kiểng, Q. 7)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thuan-phat-890"},{"id":"891","name":"Vĩnh Hội","deanery":"Xóm Chiếu","address":"158 Bến Vân Đồn, Phường Khánh Hội, TP. Hồ Chí Minh (158 Bến Vân Đồn, P.6, Q.4)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-hoi-891"},{"id":"892","name":"Xóm Chiếu","deanery":"Xóm Chiếu","address":"92B/20 Bis Tôn Thất Thuyết, Phường Xóm Chiếu, TP. Hồ Chí Minh (92B/20 bis Tôn Thất Thuyết, P.16, Q.4)","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xom-chieu-892"},{"id":"926","name":"An Nhơn","deanery":"Xóm Mới","address":"153 Lê Hoàng Phái, Phường Gò Vấp, TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-nhon-926"},{"id":"927","name":"Bắc Dũng","deanery":"Xóm Mới","address":"748/2 Thống Nhất, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bac-dung-927"},{"id":"928","name":"Đức Mẹ Hằng Cứu Giúp","deanery":"Xóm Mới","address":"730/29 Lê Đức Thọ, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-me-hang-cuu-giup-928"},{"id":"929","name":"Hà Đông","deanery":"Xóm Mới","address":"564 Thống Nhất, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ha-dong-929"},{"id":"930","name":"Hà Nội","deanery":"Xóm Mới","address":"685 Thống Nhất, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ha-noi-930"},{"id":"931","name":"Hoàng Mai","deanery":"Xóm Mới","address":"18/368 Lê Đức Thọ, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoang-mai-931"},{"id":"932","name":"Hợp An","deanery":"Xóm Mới","address":"41/1 Phạm Văn Chiêu, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hop-an-932"},{"id":"940","name":"Lam Sơn","deanery":"Xóm Mới","address":"1294 Lê Đức Thọ, Phường An Hội Đông; TP. HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-lam-son-940"},{"id":"933","name":"Lạng Sơn","deanery":"Xóm Mới","address":"1075 Lê Đức Thọ, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-lang-son-933"},{"id":"934","name":"Nữ Vương Hòa Bình","deanery":"Xóm Mới","address":"1416 Lê Đức Thọ, Phường An Hội Tây; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nu-vuong-hoa-binh-934"},{"id":"935","name":"Tân Hưng","deanery":"Xóm Mới","address":"862/42 Lê Đức Thọ, Phương An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hung-935"},{"id":"937","name":"Thạch Đà","deanery":"Xóm Mới","address":"384 Phạm Văn Chiêu, Phường Thông Tây Hội; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thach-da-937"},{"id":"936","name":"Thái Bình","deanery":"Xóm Mới","address":"751 Thống Nhất, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thai-binh-936"},{"id":"938","name":"Trung Bắc","deanery":"Xóm Mới","address":"884/1 Lê Đức Thọ, Phường An Hội Đông; TP.HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-bac-938"},{"id":"939","name":"Tử Đình","deanery":"Xóm Mới","address":"20/233A Thống Nhất, Phường An Hội Đông; TP. HCM","url":"https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tu-dinh-939"}],"assignment_sources":[{"year":2024,"url":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254"},{"year":2025,"url":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636"},{"year":2026,"url":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775"}],"unmatched_assignments":[{"name":"Cha Alphong Nguyễn Hoàng Ngọc Anh","year":2024,"role":"Phó xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254","old":"Nam Thái","new":"Vĩnh Hội","new_deanery":"Xóm Chiếu","candidate_ids":[]},{"name":"Cha Vinhsơn Nguyễn Vũ Hiệp Hoàng","year":2024,"role":"Phó xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254","old":"Vĩnh Hội","new":"Nam Thái","new_deanery":"Chí Hòa","candidate_ids":[]},{"name":"Cha Vinhsơn Vũ Đức Trọng","year":2024,"role":"Phó xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254","old":"Tân Đông","new":"Tân Phú","new_deanery":"Tân Sơn Nhì","candidate_ids":[]},{"name":"Cha Giuse Đỗ Thiện Toàn","year":2024,"role":"Tân linh mục","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254","old":"","new":"Phú Hạnh","new_deanery":"Phú Nhuận","candidate_ids":["627","521"]},{"name":"Cha Đaminh Vũ Đình Thái PSS","year":2025,"role":"Tĩnh dưỡng","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Nhân Hoà","new":"Tĩnh dưỡng","new_deanery":"","candidate_ids":[]},{"name":"Cha Phanxicô Xaviê Đậu Nguyễn Hoàng Linh","year":2025,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Nam Hoà","new":"Tân Hưng","new_deanery":"Hóc Môn","candidate_ids":[]},{"name":"Cha Giuse Hồ Thứ PSS","year":2025,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Đại chủng viện","new":"Nhân Hoà","new_deanery":"Tân Sơn Nhì","candidate_ids":[]},{"name":"Cha Vinhsơn Đỗ Viết Khôi","year":2025,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Quản nhiệm Châu Nam","new":"Hóc Môn","new_deanery":"","candidate_ids":[]},{"name":"Cha Micae Đỗ Minh Khang","year":2025,"role":"Quản nhiệm","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Xóm Chiếu","new":"Đức Mẹ Hoà Bình","new_deanery":"Sài Gòn-Chợ Quán","candidate_ids":[]},{"name":"Cha Phanxicô Xaviê Chu Gia Nghĩa","year":2025,"role":"Quản nhiệm","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Bà Điểm","new":"Vĩnh Lộc","new_deanery":"Tân Sơn Nhì","candidate_ids":[]},{"name":"Cha Vinhsơn Mai Xuân Xinh","year":2025,"role":"Quản nhiệm","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Bình Thuận","new":"Hiển Linh","new_deanery":"Gia Định","candidate_ids":[]},{"name":"Cha Anphongsô Lê Quốc Thắng","year":2025,"role":"Phó xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"An Nhơn","new":"Thủ Đức","new_deanery":"Thủ Đức","candidate_ids":[]},{"name":"Cha Tôma Aquinô Bùi Bá Toàn","year":2025,"role":"Phó xứ","source":"https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636","old":"Thiên Ân","new":"Bình Thái","new_deanery":"Bình An","candidate_ids":[]},{"name":"Giuse PHẠM THANH BÌNH","year":2026,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Bình Thọ","new":"Nam Thái","new_deanery":"Chí Hoà","candidate_ids":[]},{"name":"Phaolô NGUYỄN QUỐC HƯNG","year":2026,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Đại Chủng viện","new":"Mỹ Hoà","new_deanery":"Thủ Thiêm","candidate_ids":["119","592"]},{"name":"Đaminh NGUYỄN TRUNG KIÊN","year":2026,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Trung Mỹ Tây","new":"Lạc Quang","new_deanery":"Hóc Môn","candidate_ids":["102","793"]},{"name":"Vinhsơn NGUYỄN ĐỨC SINH","year":2026,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Thánh Mẫu","new":"Xóm Lách","new_deanery":"Tân Định","candidate_ids":[]},{"name":"Micae PHẠM TRƯỜNG TRINH","year":2026,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Thánh Phaolô 3","new":"Trung Mỹ Tây","new_deanery":"Hóc Môn","candidate_ids":[]},{"name":"Bartôlômêô NGUYỄN HOÀNG TÚ","year":2026,"role":"Chánh xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Thánh Giuse","new":"Hợp An","new_deanery":"Xóm Mới","candidate_ids":[]},{"name":"Phanxicô Xaviê PHAN MINH THUẬN","year":2026,"role":"Phó xứ","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Hà Đông","new":"Tân Phước","new_deanery":"Phú Thọ","candidate_ids":[]},{"name":"Đaminh NGUYỄN TRUNG KIÊN","year":2026,"role":"Tân linh mục","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"","new":"Thạch Đà","new_deanery":"Xóm Mới","candidate_ids":["102","793"]},{"name":"Giuse PHẠM THANH TÀI","year":2026,"role":"Nhiệm vụ chuyên biệt","source":"https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","old":"Du học","new":"Đại Chủng viện","new_deanery":"","candidate_ids":["442","639"]}],"matched_assignments_count":191,"notices":[{"url":"https://tgpsaigon.net/bai-viet/thu-rao-cac-ung-vien-pho-te-tgp-sai-gon-nam-2027-94260","title":"Thư rao các ứng viên Phó tế TGP. Sài Gòn năm 2027"},{"url":"https://tgpsaigon.net/bai-viet/thong-bao-v-v-thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775","title":"Thông báo V/v Thuyên chuyển và bổ nhiệm linh mục năm 2026"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-daminh-truong-kim-huong-qua-doi-93747","title":"Cáo phó: Linh mục Đaminh Trương Kim Hương qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-gioan-nguyen-nhu-yeng-qua-doi-93709","title":"Cáo phó: Linh mục Gioan Nguyễn Như Yêng qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-giuse-le-hoang-qua-doi-90865","title":"Cáo phó: Linh mục Giuse Lê Hoàng qua đời"},{"url":"https://tgpsaigon.net/bai-viet/thu-rao-cac-ung-vien-linh-muc-nam-2026-87994","title":"Thư rao các ứng viên linh mục năm 2026"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-anre-nguyen-van-hai-qua-doi-89101","title":"Cáo phó: Linh mục Anrê Nguyễn Văn Hai qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-phero-le-thanh-khoai-qua-doi-89091","title":"Cáo phó: Linh mục Phêrô Lê Thành Khoái qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-inhaxio-bui-si-duc-qua-doi-87871","title":"Cáo phó: Linh mục Inhaxiô Bùi Sĩ Đức qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-gioan-baotixita-huynh-van-hue-qua-doi-86158","title":"Cáo phó: Linh mục Gioan Baotixita Huỳnh Văn Huệ qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-aloisio-le-van-lieu-qua-doi-85994","title":"Cáo phó: Linh mục Aloisiô Lê Văn Liêu qua đời"},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-giuse-maria-tran-chi-nguyen-qua-doi-85641","title":"Cáo phó: Linh mục Giuse Maria Trần Chí Nguyện qua đời"}],"obituary_review":[{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-inhaxio-bui-si-duc-qua-doi-87871","title":"Cáo phó: Linh mục Inhaxiô Bùi Sĩ Đức qua đời","candidates":[]},{"url":"https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-giuse-maria-tran-chi-nguyen-qua-doi-85641","title":"Cáo phó: Linh mục Giuse Maria Trần Chí Nguyện qua đời","candidates":[]}],"source_notes":"Chỉ đối chiếu duy nhất theo tên chuẩn hóa; hồ sơ trùng tên và khác nguồn cần duyệt. Không coi nhiệm sở cũ là hiện tại."}
+{
+  "deaneries": [
+    {
+      "id": "13",
+      "name": "Bình An",
+      "head": "Lm. Giuse Đinh Hiền Tiến",
+      "count": 13
+    },
+    {
+      "id": "4",
+      "name": "Chí Hoà",
+      "head": "Lm. Gioan B. Nguyễn Ngọc Tân",
+      "count": 17
+    },
+    {
+      "id": "1",
+      "name": "Gia Định",
+      "head": "Lm. Giuse Mai Thanh Tùng",
+      "count": 13
+    },
+    {
+      "id": "7",
+      "name": "Gò Vấp",
+      "head": "Lm. Giuse Trần Anh Thụ",
+      "count": 11
+    },
+    {
+      "id": "9",
+      "name": "Hóc Môn",
+      "head": "Lm. Đa Minh Nguyễn Trung Kiên",
+      "count": 20
+    },
+    {
+      "id": "12",
+      "name": "Phú Nhuận",
+      "head": "Lm. Giuse M. Lê Quốc Thăng",
+      "count": 9
+    },
+    {
+      "id": "5",
+      "name": "Phú Thọ",
+      "head": "Lm. Gioan B. Vũ Mạnh Hùng",
+      "count": 15
+    },
+    {
+      "id": "10",
+      "name": "Sài Gòn - Chợ Quán",
+      "head": "Lm. Gabriel Trịnh Công Chánh",
+      "count": 17
+    },
+    {
+      "id": "11",
+      "name": "Tân Định",
+      "head": "Lm. Phaolô Nguyễn Quốc Hưng",
+      "count": 11
+    },
+    {
+      "id": "6",
+      "name": "Tân Sơn Nhì",
+      "head": "Lm. Phêrô Phan Khắc Triển",
+      "count": 18
+    },
+    {
+      "id": "2",
+      "name": "Thủ Đức",
+      "head": "Lm. Gioakim Trần Văn Hương",
+      "count": 12
+    },
+    {
+      "id": "3",
+      "name": "Thủ Thiêm",
+      "head": "Lm. Phêrô Nguyễn Ngọc Vượng",
+      "count": 17
+    },
+    {
+      "id": "14",
+      "name": "Xóm Chiếu",
+      "head": "Lm. Giuse M. Phạm Hồng Thái",
+      "count": 13
+    },
+    {
+      "id": "8",
+      "name": "Xóm Mới",
+      "head": "Lm. Vinh Sơn Nguyễn Minh Huấn",
+      "count": 15
+    }
+  ],
+  "parishes": [
+    {
+      "id": "1",
+      "name": "Bình An",
+      "deanery": "Bình An",
+      "address": "2287 Phạm Thế Hiển, P. Bình Đông (2287 Phạm Thế Hiển, Phường 6, Quận 8, TP. HCM)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-an-1"
+    },
+    {
+      "id": "2",
+      "name": "Bình An Thượng",
+      "deanery": "Bình An",
+      "address": "2903 Phạm Thế Hiển, P. Bình Đông (2903 Phạm Thế Hiển, P.7, Q.8, TPHCM)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-an-thuong-2"
+    },
+    {
+      "id": "3",
+      "name": "Bình Đông",
+      "deanery": "Bình An",
+      "address": "119 Bến Mễ Cốc, P. Phú Định (119 Bến Mễ Cốc, Phường 15, Quận 8, TP. Hồ Chí Minh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-dong-3"
+    },
+    {
+      "id": "4",
+      "name": "Bình Hưng",
+      "deanery": "Bình An",
+      "address": "A24/09, Quốc lộ 50, Ấp 1, Xã Bình Hưng, TP. Hồ Chí Minh (A24/09, Quốc lộ 50, Ấp 1, Xã Bình Hưng, Huyện Bình Chánh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-hung-4"
+    },
+    {
+      "id": "5",
+      "name": "Bình Minh",
+      "deanery": "Bình An",
+      "address": "132/69B Bến Bình Đông, phường Phú Định, TP. Hồ Chí Minh (132/69B Bến Bình Đông, P.14, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-minh-5"
+    },
+    {
+      "id": "6",
+      "name": "Bình Sơn",
+      "deanery": "Bình An",
+      "address": "3012 Phạm Thế Hiển, phường Bình Đông, TP. Hồ Chí Minh (3012 Phạm Thế Hiển, P.7,Q. 8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-son-6"
+    },
+    {
+      "id": "7",
+      "name": "Bình Thái",
+      "deanery": "Bình An",
+      "address": "1755 Phạm Thế Hiển, phường Bình Đông, TP. Hồ Chí Minh (1755 Phạm Thế Hiển, P.6, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thai-7"
+    },
+    {
+      "id": "8",
+      "name": "Bình Thuận",
+      "deanery": "Bình An",
+      "address": "3131 Phạm Thế Hiển, phường Bình Đông, TP. Hồ Chí Minh (3131 Phạm Thế Hiển, P.7, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thuan-8"
+    },
+    {
+      "id": "9",
+      "name": "Bình Xuyên",
+      "deanery": "Bình An",
+      "address": "68 Dương Bá Trạc, phường Chánh Hưng, TP. Hồ Chí Minh (68 Dương Bá Trạc, P.2, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-xuyen-9"
+    },
+    {
+      "id": "10",
+      "name": "Chánh Hưng",
+      "deanery": "Bình An",
+      "address": "45 Đường số 15, phường Chánh Hưng, TP. Hồ Chí Minh (45 đường 15, P.4, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chanh-hung-10"
+    },
+    {
+      "id": "11",
+      "name": "Hưng Phú",
+      "deanery": "Bình An",
+      "address": "100-102 Bến Nguyễn Duy, phường Chánh Hưng, TP. Hồ Chí Minh (100-102 Bến Nguyễn Duy, P.9, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hung-phu-11"
+    },
+    {
+      "id": "12",
+      "name": "Mông Triệu",
+      "deanery": "Bình An",
+      "address": "11E Phạm Thế Hiển, phường Chánh Hưng, TP. Hồ Chí Minh (11E Phạm Thế Hiển, Dạ Nam, Cầu chữ Y, P.3, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mong-trieu-12"
+    },
+    {
+      "id": "13",
+      "name": "Nam Hải",
+      "deanery": "Bình An",
+      "address": "277 Phạm Hùng, phường Chánh Hưng, TP. Hồ Chí Minh (277 Phạm Hùng, P.4, Q.8)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-hai-13"
+    },
+    {
+      "id": "638",
+      "name": "An Lạc",
+      "deanery": "Chí Hoà",
+      "address": "15/2 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (15/2 CMT8, P.5. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-lac-638"
+    },
+    {
+      "id": "639",
+      "name": "Antôn",
+      "deanery": "Chí Hoà",
+      "address": "947/13/3 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (947/13/3 CMT8, P.7. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-anton-639"
+    },
+    {
+      "id": "640",
+      "name": "Chí Hoà",
+      "deanery": "Chí Hoà",
+      "address": "149 Bành Văn Trân, phường Tân Sơn Nhất, TP. Hồ Chí Minh (149 Bành Văn Trân P.7. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chi-hoa-640"
+    },
+    {
+      "id": "641",
+      "name": "Khiết Tâm",
+      "deanery": "Chí Hoà",
+      "address": "28 Long Hưng, phường Tân Sơn Nhất, TP. Hồ Chí Minh (28 Long Hưng, P.7. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-khiet-tam-641"
+    },
+    {
+      "id": "642",
+      "name": "Lộc Hưng",
+      "deanery": "Chí Hoà",
+      "address": "58/6 Chấn Hưng, phường Tân Sơn Nhất, TP. Hồ Chí Minh (58/6 Chấn Hưng, P.6, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-loc-hung-642"
+    },
+    {
+      "id": "643",
+      "name": "Mẫu Tâm",
+      "deanery": "Chí Hoà",
+      "address": "389 Hoàng Văn Thụ, phường Tân Sơn Nhất, TP. Hồ Chí Minh (389 Hoàng Văn Thụ, P.2. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mau-tam-643"
+    },
+    {
+      "id": "644",
+      "name": "Nam Hoà",
+      "deanery": "Chí Hoà",
+      "address": "35/40/9 đường Đất Thánh, phường Tân Sơn Nhất, TP. Hồ Chí Minh (35/40/9 đường Đất Thánh, P.6. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-hoa-644"
+    },
+    {
+      "id": "645",
+      "name": "Nam Thái",
+      "deanery": "Chí Hoà",
+      "address": "168/50 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (168/50 CMT8, P.5. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-thai-645"
+    },
+    {
+      "id": "646",
+      "name": "Nghĩa Hoà",
+      "deanery": "Chí Hoà",
+      "address": "25/18 Nghĩa Hòa, phường Tân Sơn Nhất, TP. Hồ Chí Minh (25/18 Nghĩa Hoà, P.6. Q Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nghia-hoa-646"
+    },
+    {
+      "id": "647",
+      "name": "Sao Mai",
+      "deanery": "Chí Hoà",
+      "address": "130/54 Nghĩa Phát, phường Tân Sơn Nhất, TP. Hồ Chí Minh (130/54 Nghĩa Phát, P.7. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-sao-mai-647"
+    },
+    {
+      "id": "649",
+      "name": "Tân Chí Linh",
+      "deanery": "Chí Hoà",
+      "address": "6/25 Phạm Văn Hai, phường Tân Sơn Nhất, TP. Hồ Chí Minh (6/25 Phạm Văn Hai, P.3. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-chi-linh-649"
+    },
+    {
+      "id": "648",
+      "name": "Tân Dân",
+      "deanery": "Chí Hoà",
+      "address": "8/23 Nguyễn Đình Khơi, phường Tân Sơn Nhất, TP. Hồ Chí Minh (8/23 Nguyễn Đình Khơi, P.4. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-dan-648"
+    },
+    {
+      "id": "650",
+      "name": "Tân Sa Châu",
+      "deanery": "Chí Hoà",
+      "address": "387 Lê Văn Sỹ, phường Tân Sơn Nhất, TP. Hồ Chí Minh (387 Lê Văn Sỹ, P.2. Q Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-sa-chau-650"
+    },
+    {
+      "id": "651",
+      "name": "Thái Hoà",
+      "deanery": "Chí Hoà",
+      "address": "986/55 Cách Mạng Tháng Tám, phường Tân Sơn Nhất, TP. Hồ Chí Minh (986/55 CMT8, P.5. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thai-hoa-651"
+    },
+    {
+      "id": "652",
+      "name": "Vinh Sơn - Nghĩa Hoà",
+      "deanery": "Chí Hoà",
+      "address": "155 Nghĩa Phát, phường Tân Sơn Nhất, TP. Hồ Chí Minh (155 Nghĩa Phát, P.6. Q Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-son-nghia-hoa-652"
+    },
+    {
+      "id": "653",
+      "name": "Vinh Sơn - Ông Tạ",
+      "deanery": "Chí Hoà",
+      "address": "154/333 Phạm Văn Hai, phường Tân Sơn Nhất, TP. Hồ Chí Minh (154/333 Phạm Văn Hai, P.3. Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-son-ong-ta-653"
+    },
+    {
+      "id": "654",
+      "name": "Xây Dựng",
+      "deanery": "Chí Hoà",
+      "address": "15 Bành Văn Trân, Phường Tân Hòa (Q. Tân Bình cũ)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xay-dung-654"
+    },
+    {
+      "id": "667",
+      "name": "Bình Hòa",
+      "deanery": "Gia Định",
+      "address": "93/9 Nơ Trang Long, phường Bình Lợi Trung, TP. Hồ Chí Minh (93/9 Nơ Trang Long, P.11, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-hoa-667"
+    },
+    {
+      "id": "655",
+      "name": "Bình Lợi",
+      "deanery": "Gia Định",
+      "address": "430 Bình Lợi, phường Bình Thạnh, TP. Hồ Chí Minh (430 Bình Lợi, P.13. Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-loi-655"
+    },
+    {
+      "id": "656",
+      "name": "Chính Lộ",
+      "deanery": "Gia Định",
+      "address": "45/4N Điện Biên Phủ, phường Gia Định, TP. Hồ Chí Minh (45/4N Điện Biên Phủ, P.15, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chinh-lo-656"
+    },
+    {
+      "id": "657",
+      "name": "Đức Mẹ Vô Nhiễm",
+      "deanery": "Gia Định",
+      "address": "4Bis Hoàng Hoa Thám, phường Gia Định, TP. Hồ Chí Minh (4bis Hoàng Hoa Thám, P.7. Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-me-vo-nhiem-657"
+    },
+    {
+      "id": "658",
+      "name": "Gia Định",
+      "deanery": "Gia Định",
+      "address": "280 Bùi Hữu Nghĩa, phường Gia Định, TP. Hồ Chí Minh (280 Bùi Hữu Nghĩa, P.2, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-gia-dinh-658"
+    },
+    {
+      "id": "659",
+      "name": "Hàng Xanh",
+      "deanery": "Gia Định",
+      "address": "76 Bạch Đằng, phường Bình Thạnh, TP. Hồ Chí Minh (76 Bạch Đằng, P.24, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hang-xanh-659"
+    },
+    {
+      "id": "660",
+      "name": "Hiển Linh",
+      "deanery": "Gia Định",
+      "address": "5GH Ngô Tất Tố, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (5GH Ngô Tất Tố, P.22, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hien-linh-660"
+    },
+    {
+      "id": "661",
+      "name": "Mông Triệu",
+      "deanery": "Gia Định",
+      "address": "78 Nguyễn Cửu Vân, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (78 Nguyễn Cửu Vân, P.17, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mong-trieu-661"
+    },
+    {
+      "id": "662",
+      "name": "Phú Hiền",
+      "deanery": "Gia Định",
+      "address": "214/57Bis Vạn Kiếp, phường Gia Định, TP. Hồ Chí Minh (214/57bis Vạn Kiếp, P.3, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hien-662"
+    },
+    {
+      "id": "663",
+      "name": "Thanh Đa",
+      "deanery": "Gia Định",
+      "address": "801/67 Xô Viết Nghệ Tĩnh, phường Bình Thạnh, TP. Hồ Chí Minh (801/67 XVNT, P.26, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-da-663"
+    },
+    {
+      "id": "668",
+      "name": "Thánh Martinô",
+      "deanery": "Gia Định",
+      "address": "153 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (153 Xô Viết Nghệ Tĩnh, P.17, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-martino-668"
+    },
+    {
+      "id": "969",
+      "name": "Thánh Nguyễn Duy Khang",
+      "deanery": "Gia Định",
+      "address": "195/29 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (195/29 Xô Viết Nghệ Tĩnh, P. 17, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-nguyen-duy-khang-969"
+    },
+    {
+      "id": "665",
+      "name": "Thánh Tịnh",
+      "deanery": "Gia Định",
+      "address": "47/57 Nguyễn Văn Đậu, phường Bình Thạnh, TP. Hồ Chí Minh (47/57 Nguyễn Văn Đậu, P.6, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-tinh-665"
+    },
+    {
+      "id": "666",
+      "name": "Thị Nghè",
+      "deanery": "Gia Định",
+      "address": "22B Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, TP. Hồ Chí Minh (22B Xô Viết Nghệ Tĩnh, P.19, Q. Bình Thạnh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thi-nghe-666"
+    },
+    {
+      "id": "670",
+      "name": "Bác Ái",
+      "deanery": "Gò Vấp",
+      "address": "254 Nguyễn Thượng Hiền, Phường Hạnh Thông, TP. HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bac-ai-670"
+    },
+    {
+      "id": "671",
+      "name": "Bến Cát",
+      "deanery": "Gò Vấp",
+      "address": "220 Dương Quảng Hàm, phường An Nhơn, Thành phố Hồ Chí Minh (220 Dương Quảng Hàm, Phường 5, Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ben-cat-671"
+    },
+    {
+      "id": "672",
+      "name": "Bến Hải",
+      "deanery": "Gò Vấp",
+      "address": "332/60 Dương Quảng Hàm, phường An Nhơn, Thành phố Hồ Chí Minh (332/60 Dương Quảng Hàm, P.5, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ben-hai-672"
+    },
+    {
+      "id": "673",
+      "name": "Đức Tin",
+      "deanery": "Gò Vấp",
+      "address": "112/11 Phan Văn Trị, phường Gò Vấp, Thành phố Hồ Chí Minh (112/11 Phan Văn Trị, P.10, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-tin-673"
+    },
+    {
+      "id": "674",
+      "name": "Gò Vấp",
+      "deanery": "Gò Vấp",
+      "address": "45 Nguyễn Văn Bảo, phường Hạnh Thông, Thành phố Hồ Chí Minh (45 Nguyễn Văn Bảo, P.4, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-go-vap-674"
+    },
+    {
+      "id": "669",
+      "name": "Hạnh Thông Tây",
+      "deanery": "Gò Vấp",
+      "address": "53/7 Quang Trung, phường Thông Tây Hội, Thành phố Hồ Chí Minh (53/7 Quang Trung, P.11, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hanh-thong-tay-669"
+    },
+    {
+      "id": "676",
+      "name": "Hòa Bình",
+      "deanery": "Gò Vấp",
+      "address": "95/645 Nguyễn Kiệm, phường Hạnh Thông, Thành phố Hồ Chí Minh (95/645 Nguyễn Kiệm, P.3, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoa-binh-676"
+    },
+    {
+      "id": "677",
+      "name": "Mân Côi",
+      "deanery": "Gò Vấp",
+      "address": "90 Nguyễn Thái Sơn, phường Hạnh Thông, Thành phố Hồ Chí Minh (90 Nguyễn Thái Sơn, P.3, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-man-coi-677"
+    },
+    {
+      "id": "678",
+      "name": "Thánh Giuse",
+      "deanery": "Gò Vấp",
+      "address": "36 Nguyễn Du, phường Hạnh Thông, Thành phố Hồ Chí Minh (36 Nguyễn Du, P.7, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-678"
+    },
+    {
+      "id": "675",
+      "name": "Vĩnh Hiệp",
+      "deanery": "Gò Vấp",
+      "address": "52/382E Quang Trung, phường An Hội Tây, Thành phố Hồ Chí Minh (52/382E Quang Trung, P.12, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-hiep-675"
+    },
+    {
+      "id": "679",
+      "name": "Xóm Thuốc",
+      "deanery": "Gò Vấp",
+      "address": "213 Quang Trung, phường Gò Vấp, Thành phố Hồ Chí Minh (213 Quang Trung, P.10, Q. Gò Vấp)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xom-thuoc-679"
+    },
+    {
+      "id": "681",
+      "name": "Bà Điểm",
+      "deanery": "Hóc Môn",
+      "address": "10/8 Ấp Trung Lân, xã Bà Điểm, Thành phố Hồ Chí Minh (10/8 Ấp Trung Lân, Bà Điểm)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ba-diem-681"
+    },
+    {
+      "id": "680",
+      "name": "Ba Thôn",
+      "deanery": "Hóc Môn",
+      "address": "5/6 Hà Huy Giáp, phường An Phú Đông, Thành phố Hồ Chí Minh (5/6 Hà Huy Giáp, P.Thạnh Lộc, Quận 12)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ba-thon-680"
+    },
+    {
+      "id": "682",
+      "name": "Bạch Đằng",
+      "deanery": "Hóc Môn",
+      "address": "591A Nguyễn Ảnh Thủ, phường Trung Mỹ Tây, Thành phố Hồ Chí Minh (591A Nguyễn Ảnh Thủ, P.Trung Mỹ Tây)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bach-dang-682"
+    },
+    {
+      "id": "683",
+      "name": "Bùi Môn",
+      "deanery": "Hóc Môn",
+      "address": "4/2 Ấp Tân Tiến, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (4/2 Ấp Tân Tiến, Xuân Thới Đông)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bui-mon-683"
+    },
+    {
+      "id": "684",
+      "name": "Cầu Lớn",
+      "deanery": "Hóc Môn",
+      "address": "1E Đặng Công Bỉnh, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (1E, Đặng Công Bỉnh, Xuân Thới Sơn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cau-lon-684"
+    },
+    {
+      "id": "685",
+      "name": "Châu Nam",
+      "deanery": "Hóc Môn",
+      "address": "76/8 Thống Nhất 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (76/8 Thống Nhất 2, Tân Thới Nhì)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chau-nam-685"
+    },
+    {
+      "id": "686",
+      "name": "Chợ Cầu",
+      "deanery": "Hóc Môn",
+      "address": "30/7 Nguyễn Văn Quá, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh (30/7 Nguyễn Văn Quá, Đông Hưng Thuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cho-cau-686"
+    },
+    {
+      "id": "687",
+      "name": "Đông Quang",
+      "deanery": "Hóc Môn",
+      "address": "35 Khu phố 5, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh (35 KP.5, Đông Hưng Thuận 2)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dong-quang-687"
+    },
+    {
+      "id": "688",
+      "name": "Hóc Môn",
+      "deanery": "Hóc Môn",
+      "address": "5/15C đường Lê Thị Hà, xã Hóc Môn, Thành phố Hồ Chí Minh (5/15C đường Lê Thị Hà, Tổ 68, KP.8, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoc-mon-688"
+    },
+    {
+      "id": "689",
+      "name": "Lạc Quang",
+      "deanery": "Hóc Môn",
+      "address": "51/5 Lạc Quang, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh (51/5 Lạc Quang, KP.2, Tân Thới Nhất)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-lac-quang-689"
+    },
+    {
+      "id": "973",
+      "name": "Mỹ Hòa",
+      "deanery": "Hóc Môn",
+      "address": "14/4A đường Thương Mại 1, ấp Mỹ Hòa 1, xã Bà Điểm, Thành phố Hồ Chí Minh (14/4A, đường Thương Mại 1, ấp Mỹ Hòa 1, xã Trung Chánh, huyện Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-my-hoa-973"
+    },
+    {
+      "id": "690",
+      "name": "Nam Hưng",
+      "deanery": "Hóc Môn",
+      "address": "53/7 Thống Nhất 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (53/7 Thống Nhất 2, Tân Thới Nhì)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nam-hung-690"
+    },
+    {
+      "id": "691",
+      "name": "Tân Đông",
+      "deanery": "Hóc Môn",
+      "address": "8/10A Ấp 4, xã Đông Thạnh, Thành phố Hồ Chí Minh (8/10A Ấp 4, Xã Đông Thạnh, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-dong-691"
+    },
+    {
+      "id": "692",
+      "name": "Tân Hiệp",
+      "deanery": "Hóc Môn",
+      "address": "2/1 Ấp Tân Thới 3, xã Hóc Môn, Thành phố Hồ Chí Minh (2/1 Ấp Tân Thới 3, Tân Hiệp, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hiep-692"
+    },
+    {
+      "id": "693",
+      "name": "Tân Hưng",
+      "deanery": "Hóc Môn",
+      "address": "1C Khu phố 1, phường Tân Thới Hiệp, Thành phố Hồ Chí Minh (1C Khu phố I, P.Tân Thới Hiệp, Q12)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hung-693"
+    },
+    {
+      "id": "694",
+      "name": "Tân Mỹ",
+      "deanery": "Hóc Môn",
+      "address": "K.18, Ấp Mỹ Hòa 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (K.18, Ấp Mỹ Hoà 2, Xuân Thới Đông, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-my-694"
+    },
+    {
+      "id": "695",
+      "name": "Tân Quy",
+      "deanery": "Hóc Môn",
+      "address": "1/1 Bùi Công Trừng, Ấp 2, xã Đông Thạnh, Thành phố Hồ Chí Minh (1/1 Bùi Công Trừng, Ấp 2, Xã Nhị Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-quy-695"
+    },
+    {
+      "id": "696",
+      "name": "Tân Thịnh",
+      "deanery": "Hóc Môn",
+      "address": "4/33A Ấp Nhị Tân 2, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh (4/33A Ấp Nhị Tân 2, Tân Thới Nhì, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-thinh-696"
+    },
+    {
+      "id": "697",
+      "name": "Trung Chánh",
+      "deanery": "Hóc Môn",
+      "address": "103/5 Ấp Trung Chánh 1, xã Bà Điểm, Thành phố Hồ Chí Minh (103/5 Ấp Trung Chánh 1, Xã Trung Chánh, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-chanh-697"
+    },
+    {
+      "id": "698",
+      "name": "Trung Mỹ Tây",
+      "deanery": "Hóc Môn",
+      "address": "40/4 Trung Mỹ Tây, phường Trung Mỹ Tây, Thành phố Hồ Chí Minh (40/4 Trung Mỹ Tây, Xã Trung Chánh, Hóc Môn)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-my-tay-698"
+    },
+    {
+      "id": "715",
+      "name": "Đa Minh",
+      "deanery": "Phú Nhuận",
+      "address": "190 Lê Văn Sỹ, phường Phú Nhuận, Thành phố Hồ Chí Minh (190 Lê Văn Sỹ, P.10, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-da-minh-715"
+    },
+    {
+      "id": "716",
+      "name": "Phát Diệm",
+      "deanery": "Phú Nhuận",
+      "address": "485 Nguyễn Kiệm, phường Đức Nhuận, Thành phố Hồ Chí Minh (485 Nguyễn Kiệm, P.9, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phat-diem-716"
+    },
+    {
+      "id": "717",
+      "name": "Phú Hải",
+      "deanery": "Phú Nhuận",
+      "address": "69 Cô Giang, phường Cầu Kiệu, Thành phố Hồ Chí Minh (69 Cô Giang, P.1, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hai-717"
+    },
+    {
+      "id": "718",
+      "name": "Phú Hạnh",
+      "deanery": "Phú Nhuận",
+      "address": "121 Phan Đăng Lưu, phường Cầu Kiệu, Thành phố Hồ Chí Minh (121 Phan Đăng Lưu, P.7, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hanh-718"
+    },
+    {
+      "id": "719",
+      "name": "Phú Lộc",
+      "deanery": "Phú Nhuận",
+      "address": "109–111–113 Duy Tân, phường Cầu Kiệu, Thành phố Hồ Chí Minh (109 - 111 - 113 Duy Tân, P.15, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-loc-719"
+    },
+    {
+      "id": "720",
+      "name": "Phú Nhuận",
+      "deanery": "Phú Nhuận",
+      "address": "91 Hoàng Văn Thụ, phường Phú Nhuận, Thành phố Hồ Chí Minh (91 Hoàng Văn Thụ, P.8, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-nhuan-720"
+    },
+    {
+      "id": "721",
+      "name": "Phú Quý",
+      "deanery": "Phú Nhuận",
+      "address": "130 Cao Thắng, phường Phú Nhuận, Thành phố Hồ Chí Minh (130 Cao Thắng, P.17, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-quy-721"
+    },
+    {
+      "id": "722",
+      "name": "Tân Hòa",
+      "deanery": "Phú Nhuận",
+      "address": "525/92 Huỳnh Văn Bánh, phường Phú Nhuận, Thành phố Hồ Chí Minh (525/92 Huỳnh Văn Bánh, P.14, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hoa-722"
+    },
+    {
+      "id": "723",
+      "name": "Thánh Mẫu",
+      "deanery": "Phú Nhuận",
+      "address": "129 Nguyễn Công Hoan, phường Cầu Kiệu, Thành phố Hồ Chí Minh (129 Nguyễn Công Hoan, P.7, Q. Phú Nhuận)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-mau-723"
+    },
+    {
+      "id": "849",
+      "name": "Bắc Hà",
+      "deanery": "Phú Thọ",
+      "address": "419 Lý Thái Tổ, phường Vườn Lài, Thành phố Hồ Chí Minh (419 Lý Thái Tổ, P.9, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bac-ha-849"
+    },
+    {
+      "id": "850",
+      "name": "Bình Thới",
+      "deanery": "Phú Thọ",
+      "address": "161D/106/10 Lạc Long Quân, phường Bình Thới, Thành phố Hồ Chí Minh (161D/106/10 Lạc Long Quân, P.3, Q. 11)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thoi-850"
+    },
+    {
+      "id": "851",
+      "name": "Đồng Tiến",
+      "deanery": "Phú Thọ",
+      "address": "54 Thành Thái, phường Hòa Hưng, Thành phố Hồ Chí Minh (54 Thành Thái, P.12, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dong-tien-851"
+    },
+    {
+      "id": "852",
+      "name": "Hòa Hưng",
+      "deanery": "Phú Thọ",
+      "address": "104 Tô Hiến Thành, phường Hòa Hưng, Thành phố Hồ Chí Minh (104 Tô Hiến Thành, P.15, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoa-hung-852"
+    },
+    {
+      "id": "853",
+      "name": "Phú Bình",
+      "deanery": "Phú Thọ",
+      "address": "423 Lạc Long Quân, phường Hòa Bình, Thành phố Hồ Chí Minh (423 Lạc Long Quân, P.5, Q. 11)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-binh-853"
+    },
+    {
+      "id": "854",
+      "name": "Phú Hòa",
+      "deanery": "Phú Thọ",
+      "address": "19/2 Hoàng Xuân Nhị, phường Tân Phú, Thành phố Hồ Chí Minh (19/2 Hoàng Xuân Nhị, P.Phú Trung, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-hoa-854"
+    },
+    {
+      "id": "855",
+      "name": "Tân Phú Hòa",
+      "deanery": "Phú Thọ",
+      "address": "173/45/51 Khuông Việt, phường Tân Phú, Thành phố Hồ Chí Minh (173/45/51 Khuông Việt, P.Phú Trung, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-phu-hoa-855"
+    },
+    {
+      "id": "856",
+      "name": "Tân Phước",
+      "deanery": "Phú Thọ",
+      "address": "245 Nguyễn Thị Nhỏ, phường Tân Hòa, Thành phố Hồ Chí Minh (245 Nguyễn Thị Nhỏ, P.9, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-phuoc-856"
+    },
+    {
+      "id": "857",
+      "name": "Tân Trang",
+      "deanery": "Phú Thọ",
+      "address": "32 Tân Xuân, phường Tân Hòa, Thành phố Hồ Chí Minh (32 Tân Xuân, P.8, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-trang-857"
+    },
+    {
+      "id": "860",
+      "name": "Thăng Long",
+      "deanery": "Phú Thọ",
+      "address": "84/80 Tôn Thất Hiệp, phường Phú Thọ, Thành phố Hồ Chí Minh (84/80 Tôn Thất Hiệp, P.13, Q. 11)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thang-long-860"
+    },
+    {
+      "id": "863",
+      "name": "Thánh Giuse",
+      "deanery": "Phú Thọ",
+      "address": "666/14/11 đường 3 Tháng 2, phường Diên Hồng, Thành phố Hồ Chí Minh (666/14/11 đường 3/2, P.14, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-863"
+    },
+    {
+      "id": "859",
+      "name": "Thánh Phaolô",
+      "deanery": "Phú Thọ",
+      "address": "352 Lê Hồng Phong, phường Vườn Lài, Thành phố Hồ Chí Minh (352 Lê Hồng Phong, P.1, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phaolo-859"
+    },
+    {
+      "id": "858",
+      "name": "Tống Viết Bường",
+      "deanery": "Phú Thọ",
+      "address": "J10 Hương Giang, phường Hòa Hưng, Thành phố Hồ Chí Minh (J10 Hương Giang, P.15, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tong-viet-buong-858"
+    },
+    {
+      "id": "861",
+      "name": "Vĩnh Hoà",
+      "deanery": "Phú Thọ",
+      "address": "86/75 Ông Ích Khiêm, phường Hòa Bình, Thành phố Hồ Chí Minh (86/75 Ông Ích Khiêm, P.5, Q. 11)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-hoa-861"
+    },
+    {
+      "id": "862",
+      "name": "Vinh Sơn Phaolô",
+      "deanery": "Phú Thọ",
+      "address": "423–425 đường 3 Tháng 2, phường Diên Hồng, Thành phố Hồ Chí Minh (423-425 đường 3/2, P.10, Q. 10)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-son-phaolo-862"
+    },
+    {
+      "id": "699",
+      "name": "An Bình",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "4 An Bình, phường Chợ Quán, Thành phố Hồ Chí Minh (4 An Bình, P.5, Q. 5)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-binh-699"
+    },
+    {
+      "id": "706",
+      "name": "Antôn Cầu Ông Lãnh",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "18 Phan Văn Trường, Phường Bến Thành, Thành phố Hồ Chí Minh (Địa chỉ cũ: 18 Phan Văn Trường, Cầu Ông Lãnh, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-anton-cau-ong-lanh-706"
+    },
+    {
+      "id": "707",
+      "name": "Bàn Cờ",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "48 Nguyễn Thiện Thuật, phường Bàn Cờ, Thành phố Hồ Chí Minh (48 Nguyễn Thiện Thuật, P.2, Q. 3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ban-co-707"
+    },
+    {
+      "id": "700",
+      "name": "Bình Phước",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "634 Phạm Văn Chí, phường Bình Tiên, Thành phố Hồ Chí Minh (634 Phạm Văn Chí, P.8, Q. 6)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-phuoc-700"
+    },
+    {
+      "id": "708",
+      "name": "Cầu Kho",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "31 Trần Đình Xu, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh (31 Trần Đình Xu, P.Cầu Kho, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cau-kho-708"
+    },
+    {
+      "id": "705",
+      "name": "Chánh Tòa",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "1 Công xã Paris, phường Sài Gòn, Thành phố Hồ Chí Minh (1 Công xã Paris, P.Bến Nghé, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chanh-toa-705"
+    },
+    {
+      "id": "709",
+      "name": "Chợ Đũi",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "1 Tôn Thất Tùng, phường Bến Thành, Thành phố Hồ Chí Minh (1 Tôn Thất Tùng, P. Bến Thành)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cho-dui-709"
+    },
+    {
+      "id": "701",
+      "name": "Chợ Quán",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "120 Trần Bình Trọng, phường Chợ Quán, Thành phố Hồ Chí Minh (120 Trần Bình Trọng, P.2, Q. 5)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cho-quan-701"
+    },
+    {
+      "id": "942",
+      "name": "Chúa Hiển Linh",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "38 Kinh Dương Vương, phường Phú Lâm, Thành phố Hồ Chí Minh (38 Kinh Dương Vương, P.13, Q. 6)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chua-hien-linh-942"
+    },
+    {
+      "id": "972",
+      "name": "Đại Chủng Viện Thánh Giuse",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "6 Tôn Đức Thắng, phường Sài Gòn, Thành phố Hồ Chí Minh (6 Tôn Đức Thắng P. Bến Nghé Q.1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dai-chung-vien-thanh-giuse-972"
+    },
+    {
+      "id": "710",
+      "name": "Đức Bà Fatima",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "212B/1A Nguyễn Trãi, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh (212B/1A Nguyễn Trãi, P.Nguyễn Cư Trinh, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-ba-fatima-710"
+    },
+    {
+      "id": "711",
+      "name": "Đức Bà Hoà Bình",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "26A Nguyễn Thái Bình, phường Bến Thành, Thành phố Hồ Chí Minh (26A Nguyễn Thái Bình, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-ba-hoa-binh-711"
+    },
+    {
+      "id": "702",
+      "name": "Jeanne d'Arc",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "116A Hùng Vương, phường Chợ Lớn, Thành phố Hồ Chí Minh (116A Hùng Vương, P.9, Q. 5)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-jeanne-d-arc-702"
+    },
+    {
+      "id": "712",
+      "name": "Mạc ty Nho",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "16A Nguyễn Thị Minh Khai, phường Sài Gòn, Thành phố Hồ Chí Minh (16A Nguyễn Thị Minh Khai, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mac-ty-nho-712"
+    },
+    {
+      "id": "703",
+      "name": "Mai Khôi",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "666/66 Võ Văn Kiệt, phường Chợ Quán, Thành phố Hồ Chí Minh (666/66 Võ Văn Kiệt Phường 01 Quận 5 (số cũ: 48/39 Bến Hàm Tử))",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mai-khoi-703"
+    },
+    {
+      "id": "713",
+      "name": "Phanxicô Đakao",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "50 Nguyễn Đình Chiểu, phường Sài Gòn, Thành phố Hồ Chí Minh (50 Nguyễn Đình Chiểu, P.Đakao, Q. 1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phanxico-dakao-713"
+    },
+    {
+      "id": "704",
+      "name": "Thánh Phanxicô Xaviê",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "25 Học Lạc, phường Chợ Lớn, Thành phố Hồ Chí Minh (25 Học Lạc, P.14, Q. 5)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phanxico-xavie-704"
+    },
+    {
+      "id": "971",
+      "name": "Trung tâm Mục vụ",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "6bis Tôn Đức Thắng, phường Sài Gòn, Thành phố Hồ Chí Minh (6bis Tôn Đức Thắng P. Bến Nghé Q.1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-tam-muc-vu-971"
+    },
+    {
+      "id": "714",
+      "name": "Vườn Chuối",
+      "deanery": "Sài Gòn - Chợ Quán",
+      "address": "205/51 Cách Mạng Tháng Tám, phường Xuân Hòa, Thành phố Hồ Chí Minh (205/51 Cách Mạng Tháng Tám, P.4, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vuon-chuoi-714"
+    },
+    {
+      "id": "944",
+      "name": "An Phú",
+      "deanery": "Tân Định",
+      "address": "205/45 Trần Văn Đang, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (205/45 Trần Văn Đang, P.11, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-phu-944"
+    },
+    {
+      "id": "945",
+      "name": "Bùi Phát",
+      "deanery": "Tân Định",
+      "address": "453/105KC Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (453/105KC Lê Văn Sỹ, P.12, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bui-phat-945"
+    },
+    {
+      "id": "946",
+      "name": "Công Lý",
+      "deanery": "Tân Định",
+      "address": "489 Hoàng Sa, phường Xuân Hòa, Thành phố Hồ Chí Minh (489 Hoàng Sa, Phường Võ thị Sáu, Quận 3, TP HCM (số cũ: 62/147A Lý Chính Thắng, P8, Q3))",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cong-ly-946"
+    },
+    {
+      "id": "947",
+      "name": "Đức Mẹ Hằng Cứu Giúp",
+      "deanery": "Tân Định",
+      "address": "38 Kỳ Đồng, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (38 Kỳ Đồng, P.9, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-me-hang-cuu-giup-947"
+    },
+    {
+      "id": "948",
+      "name": "Mai Khôi",
+      "deanery": "Tân Định",
+      "address": "44 Tú Xương, phường Xuân Hòa, Thành phố Hồ Chí Minh (44 Tú Xương, P.7, Q. 3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mai-khoi-948"
+    },
+    {
+      "id": "949",
+      "name": "Tân Định",
+      "deanery": "Tân Định",
+      "address": "289 Hai Bà Trưng, phường Xuân Hòa, Thành phố Hồ Chí Minh (289 Hai Bà Trưng, P.8, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-dinh-949"
+    },
+    {
+      "id": "950",
+      "name": "Thánh Gia",
+      "deanery": "Tân Định",
+      "address": "18/2 Trần Quý Khoách, phường Tân Định, Thành phố Hồ Chí Minh. (18/2 Trần Quý Khoách, Tân Định, Q.1)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-gia-950"
+    },
+    {
+      "id": "954",
+      "name": "Thánh Gioan Phaolô II",
+      "deanery": "Tân Định",
+      "address": "91/10-12 Trần Quang Diệu, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (91/10-12 Trần Quang Diệu, P.13, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-gioan-phaolo-ii-954"
+    },
+    {
+      "id": "951",
+      "name": "Thánh Phaolô 3",
+      "deanery": "Tân Định",
+      "address": "262/14 Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (262/14 Lê Văn Sỹ, P.14, Q. 3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phaolo-3-951"
+    },
+    {
+      "id": "952",
+      "name": "Vườn Xoài",
+      "deanery": "Tân Định",
+      "address": "413 Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh (413 Lê Văn Sỹ, P.12, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vuon-xoai-952"
+    },
+    {
+      "id": "953",
+      "name": "Xóm Lách",
+      "deanery": "Tân Định",
+      "address": "134/109/18A Lý Chính Thắng, phường Xuân Hòa, Thành phố Hồ Chí Minh (134/109/18A Lý Chính Thắng, P.7, Q.3)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xom-lach-953"
+    },
+    {
+      "id": "908",
+      "name": "Bình Chánh",
+      "deanery": "Tân Sơn Nhì",
+      "address": "C5/1 Ấp 3, đường Trịnh Như Khuê, xã Bình Chánh, Thành phố Hồ Chí Minh (C5/1 Ấp 3, Trịnh Như Khuê, Xã Bình Chánh, Huyện Bình Chánh)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-chanh-908"
+    },
+    {
+      "id": "909",
+      "name": "Bình Thuận",
+      "deanery": "Tân Sơn Nhì",
+      "address": "722 Tân Kỳ Tân Quý, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh (722 Tân Kỳ, Tân Quý, Bình Hưng Hoà, Q. Bình Tân)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-thuan-909"
+    },
+    {
+      "id": "974",
+      "name": "Đắc Lộ",
+      "deanery": "Tân Sơn Nhì",
+      "address": "97 Trường Chinh, phường Bảy Hiền, Thành phố Hồ Chí Minh (97 Trường Chinh, P.12, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dac-lo-974"
+    },
+    {
+      "id": "976",
+      "name": "Giáo họ Giuse - Vĩnh Lộc B",
+      "deanery": "Tân Sơn Nhì",
+      "address": "111 Đường 6B, xã Vĩnh Lộc, Thành phố Hồ Chí Minh (111 Đường 6B, Xã Vĩnh Lộc B, Huyện Bình Chánh. TP.HCM)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-giao-ho-giuse-vinh-loc-b-976"
+    },
+    {
+      "id": "910",
+      "name": "Gò Mây",
+      "deanery": "Tân Sơn Nhì",
+      "address": "791/2 Lê Trọng Tấn, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh (791/2 Lê Trọng Tấn, Bình Hưng Hoà, Q. Bình Tân)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-go-may-910"
+    },
+    {
+      "id": "913",
+      "name": "Hy Vọng",
+      "deanery": "Tân Sơn Nhì",
+      "address": "69 Phan Huy Ích, phường Tân Sơn, Thành phố Hồ Chí Minh (69 Phan Huy Ích, P.15, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hy-vong-913"
+    },
+    {
+      "id": "912",
+      "name": "Nhân Hòa",
+      "deanery": "Tân Sơn Nhì",
+      "address": "45 Hồ Đắc Di, phường Tây Thạnh, Thành phố Hồ Chí Minh (45 Hồ Đắc Di, P.Tây Thạnh, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nhan-hoa-912"
+    },
+    {
+      "id": "914",
+      "name": "Ninh Phát",
+      "deanery": "Tân Sơn Nhì",
+      "address": "2838 (số cũ 3A62) Trần Văn Giàu, xã Tân Vĩnh Lộc, Tp.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ninh-phat-914"
+    },
+    {
+      "id": "915",
+      "name": "Phú Thọ Hòa",
+      "deanery": "Tân Sơn Nhì",
+      "address": "39 Lương Trúc Đàm, phường Phú Thạnh, Thành phố Hồ Chí Minh (39 Lương Trúc Đàm, P.Hiệp Tân, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-tho-hoa-915"
+    },
+    {
+      "id": "916",
+      "name": "Phú Trung",
+      "deanery": "Tân Sơn Nhì",
+      "address": "1434 Lạc Long Quân, Phường Bảy Hiền, TP. Hồ Chí Minh (1434 Lạc Long Quân, P.11, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-trung-916"
+    },
+    {
+      "id": "924",
+      "name": "Tân Châu",
+      "deanery": "Tân Sơn Nhì",
+      "address": "98/1 Trường Chinh, Phường Bảy Hiền, Thành phố Hồ Chí Minh (98/1 Trường Chinh, P.12, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-chau-924"
+    },
+    {
+      "id": "917",
+      "name": "Tân Hương",
+      "deanery": "Tân Sơn Nhì",
+      "address": "162 Tân Hương, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh (162 Tân Hương, P.Tân Quý, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-huong-917"
+    },
+    {
+      "id": "918",
+      "name": "Tân Phú",
+      "deanery": "Tân Sơn Nhì",
+      "address": "90 Nguyễn Hậu, Phường Phú Thọ Hòa, Thành phố Hồ Chí Minh (90 Nguyễn Hậu, P.Tân Thành, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-phu-918"
+    },
+    {
+      "id": "919",
+      "name": "Tân Thái Sơn",
+      "deanery": "Tân Sơn Nhì",
+      "address": "1 Hoàng Văn Hoè, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh (1 Hoàng Văn Hoè, P.Tân Quý, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-thai-son-919"
+    },
+    {
+      "id": "920",
+      "name": "Tân Thành",
+      "deanery": "Tân Sơn Nhì",
+      "address": "54/19 Nguyễn Hồng Đào, Phường Tân Bình, Thành phố Hồ Chí Minh (54/19 Nguyễn Hồng Đào, P.14, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-thanh-920"
+    },
+    {
+      "id": "921",
+      "name": "Tân Việt",
+      "deanery": "Tân Sơn Nhì",
+      "address": "241bis Trường Chinh, Phường Bảy Hiền, Thành phố Hồ Chí Minh (241bis Trường Chinh, P.12, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-viet-921"
+    },
+    {
+      "id": "925",
+      "name": "Thánh Martinô",
+      "deanery": "Tân Sơn Nhì",
+      "address": "266 Độc Lập, phường Tân Sơn Nhì, Thành phố Hồ Chí Minh (266 Độc Lập, P. Tân Thành, Q. Tân Phú., Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-martino-925"
+    },
+    {
+      "id": "975",
+      "name": "Thánh Phanxicô Xaviê",
+      "deanery": "Tân Sơn Nhì",
+      "address": "151/67/49/9 Liên Khu 4-5, Phường Bình Tân, Thành phố Hồ Chí Minh (151/67/49/9 Liên khu 4-5, Phường Bình Tân, TP.HCM)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phanxico-xavie-975"
+    },
+    {
+      "id": "943",
+      "name": "Thánh Phaolô",
+      "deanery": "Tân Sơn Nhì",
+      "address": "280 Vành Đai Trong, Phường An Lạc, Thành phố Hồ Chí Minh (280 Vành Đai Trong, P.Bình Trị Đông B, Q. Bình Tân)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-phaolo-943"
+    },
+    {
+      "id": "922",
+      "name": "Thiên Ân",
+      "deanery": "Tân Sơn Nhì",
+      "address": "179 Lê Niệm, Phường Phú Thạnh, Thành phố Hồ Chí Minh (179 Lê Niệm, P.Phú Thạnh, Q. Tân Phú)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thien-an-922"
+    },
+    {
+      "id": "923",
+      "name": "Văn Côi",
+      "deanery": "Tân Sơn Nhì",
+      "address": "97/41 Nguyễn Tử Nha, Phường Bảy Hiền, Thành phố Hồ Chí Minh (97/41 Nguyễn Tử Nha, P.12, Q. Tân Bình)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-van-coi-923"
+    },
+    {
+      "id": "959",
+      "name": "Bình Chiểu",
+      "deanery": "Thủ Đức",
+      "address": "902/2A Tỉnh lộ 43, Khu phố 1, Phường Tam Bình, Thành phố Hồ Chí Minh (902/2A Tỉnh lộ 43, KP.1, P.Bình Chiểu, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-chieu-959"
+    },
+    {
+      "id": "960",
+      "name": "Bình Thọ",
+      "deanery": "Thủ Đức",
+      "address": "356/20 Võ Văn Ngân, Phường Thủ Đức, Thành phố Hồ Chí Minh (356/20 Võ Văn Ngân, KP.3, P.Bình Thọ, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-binh-tho-960"
+    },
+    {
+      "id": "961",
+      "name": "Châu Bình",
+      "deanery": "Thủ Đức",
+      "address": "470/17 Tỉnh lộ 43, Phường Tam Bình, Thành phố Hồ Chí Minh (470/17 Tỉnh lộ 43, P.Tam Phú, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-chau-binh-961"
+    },
+    {
+      "id": "962",
+      "name": "Fatima Bình Triệu",
+      "deanery": "Thủ Đức",
+      "address": "58 Đường số 5, Khu phố 1, Phường Hiệp Bình, Thành phố Hồ Chí Minh (58 đường 5, KP.1, P.Hiệp Bình Chánh, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-fatima-binh-trieu-962"
+    },
+    {
+      "id": "963",
+      "name": "Hiển Linh",
+      "deanery": "Thủ Đức",
+      "address": "19 Đường số 5, Khu phố 2, Phường Linh Xuân, Thành phố Hồ Chí Minh (19 đường 5, KP.2, Linh Trung, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hien-linh-963"
+    },
+    {
+      "id": "957",
+      "name": "Khiết Tâm",
+      "deanery": "Thủ Đức",
+      "address": "15 Đường số 4, Khu phố 4, Phường Tam Bình, Thành phố Hồ Chí Minh (15 đường 4, KP.4, P.Bình Chiểu, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-khiet-tam-957"
+    },
+    {
+      "id": "964",
+      "name": "Tam Hà",
+      "deanery": "Thủ Đức",
+      "address": "66 đường Tam Hà, Phường Tam Bình, Thành phố Hồ Chí Minh (66 đường Tam Hà, P.Tam Phú, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tam-ha-964"
+    },
+    {
+      "id": "965",
+      "name": "Tam Hải",
+      "deanery": "Thủ Đức",
+      "address": "180 Tam Châu, Phường Tam Bình, Thành phố Hồ Chí Minh (180 Tam Châu, KP.2, P.Tam Bình, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tam-hai-965"
+    },
+    {
+      "id": "958",
+      "name": "Thánh Nguyễn Duy Khang",
+      "deanery": "Thủ Đức",
+      "address": "32 Đường số 25, Khu phố 1, Phường Thủ Đức, Thành phố Hồ Chí Minh. (32 đường 25, KP.1, P.Linh Đông, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-nguyen-duy-khang-958"
+    },
+    {
+      "id": "966",
+      "name": "Thủ Đức",
+      "deanery": "Thủ Đức",
+      "address": "51 Võ Văn Ngân, Phường Thủ Đức, Thành phố Hồ Chí Minh (51 Võ Văn Ngân, P.Linh Chiểu, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thu-duc-966"
+    },
+    {
+      "id": "967",
+      "name": "Từ Đức",
+      "deanery": "Thủ Đức",
+      "address": "42 Đường số 4, Khu phố 2, Phường Thủ Đức, Thành phố Hồ Chí Minh (42 đường 4, KP.2, P.Bình Thọ, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tu-duc-967"
+    },
+    {
+      "id": "968",
+      "name": "Xuân Hiệp",
+      "deanery": "Thủ Đức",
+      "address": "54 Đường số 5, Khu phố 4, Phường Linh Xuân, Thành phố Hồ Chí Minh (54 đường 5, KP.4, P.Linh Xuân, Q. Thủ Đức)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xuan-hiep-968"
+    },
+    {
+      "id": "864",
+      "name": "Cao Thái",
+      "deanery": "Thủ Thiêm",
+      "address": "34/17 Vĩnh Thuận, Phường Long Bình, Thành phố Hồ Chí Minh (34/17 Vĩnh Thuận, Phường Long Bình, TP.HCM)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cao-thai-864"
+    },
+    {
+      "id": "865",
+      "name": "Công Thành",
+      "deanery": "Thủ Thiêm",
+      "address": "58 đường 27, Phường Bình Trưng, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-cong-thanh-865"
+    },
+    {
+      "id": "866",
+      "name": "Long Bình",
+      "deanery": "Thủ Thiêm",
+      "address": "1259 Nguyễn Xiển, Phường Long Bình, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-long-binh-866"
+    },
+    {
+      "id": "867",
+      "name": "Long Đại",
+      "deanery": "Thủ Thiêm",
+      "address": "Hẻm 82 đường số 2, Phường Long Phước, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-long-dai-867"
+    },
+    {
+      "id": "868",
+      "name": "Long Thạnh Mỹ",
+      "deanery": "Thủ Thiêm",
+      "address": "67 Phan Đạt Đức, Phường Long Bình, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-long-thanh-my-868"
+    },
+    {
+      "id": "869",
+      "name": "Minh Đức",
+      "deanery": "Thủ Thiêm",
+      "address": "10 đường 154, Phường Tăng Nhơn Phú, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-minh-duc-869"
+    },
+    {
+      "id": "870",
+      "name": "Mỹ Hòa",
+      "deanery": "Thủ Thiêm",
+      "address": "136 Đường số 11, Phường Bình Trưng, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-my-hoa-870"
+    },
+    {
+      "id": "871",
+      "name": "Phú Hữu",
+      "deanery": "Thủ Thiêm",
+      "address": "951 Nguyễn Duy Trinh, Phường Long Trường, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-huu-871"
+    },
+    {
+      "id": "872",
+      "name": "Tân Đức",
+      "deanery": "Thủ Thiêm",
+      "address": "618 đường Đỗ Xuân Hợp , Phường Phước Long, TPHCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-duc-872"
+    },
+    {
+      "id": "873",
+      "name": "Tân Lập",
+      "deanery": "Thủ Thiêm",
+      "address": "460 đường 24, Phường Bình Trưng, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-lap-873"
+    },
+    {
+      "id": "874",
+      "name": "Thánh Cẩm",
+      "deanery": "Thủ Thiêm",
+      "address": "12 đường 11, Phường Long Bình, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-cam-874"
+    },
+    {
+      "id": "875",
+      "name": "Thánh Gẫm",
+      "deanery": "Thủ Thiêm",
+      "address": "12 đường 16 Phường Long Bình, TPHCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-gam-875"
+    },
+    {
+      "id": "879",
+      "name": "Thánh Giuse Thợ",
+      "deanery": "Thủ Thiêm",
+      "address": "146/1 đường Nam Hòa, Phường Phước Long, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-tho-879"
+    },
+    {
+      "id": "880",
+      "name": "Thánh Linh",
+      "deanery": "Thủ Thiêm",
+      "address": "9 Đường Đình Phong Phú, Phường Tăng Nhơn Phú, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-linh-880"
+    },
+    {
+      "id": "876",
+      "name": "Thánh Tâm",
+      "deanery": "Thủ Thiêm",
+      "address": "43 Trần Hưng Đạo , Phường Tăng Nhơn Phú, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-tam-876"
+    },
+    {
+      "id": "877",
+      "name": "Thiên Thần",
+      "deanery": "Thủ Thiêm",
+      "address": "600 Võ Nguyên Giáp, Phường An Khánh, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thien-than-877"
+    },
+    {
+      "id": "878",
+      "name": "Thủ Thiêm",
+      "deanery": "Thủ Thiêm",
+      "address": "58 Nguyễn Thiện Thành, Phường An Khánh, TPHCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thu-thiem-878"
+    },
+    {
+      "id": "881",
+      "name": "An Phú",
+      "deanery": "Xóm Chiếu",
+      "address": "Số 62, Đường số 5, Khu dân cư Him Lam, Phường Tân Hưng, Thành phố Hồ Chí Minh (Số 62 Đường số 5, Khu dân cư Him-lam, P. Tân Hưng, Q. 7)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-phu-881"
+    },
+    {
+      "id": "882",
+      "name": "An Thới Đông",
+      "deanery": "Xóm Chiếu",
+      "address": "Ấp An Hòa, Xã An Thới Đông, Thành phố Hồ Chí Minh (Ấp An Hoà, Xã An Thới Đông, Huyện Cần Giờ)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-thoi-dong-882"
+    },
+    {
+      "id": "883",
+      "name": "Cần Giờ",
+      "deanery": "Xóm Chiếu",
+      "address": "183/2 Miễu Nhì, Xã Cần Giờ, Thành phố Hồ Chí Minh (183/2 Miễu Nhì, Xã Cần Thạnh, Huyện Cần Giờ)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-can-gio-883"
+    },
+    {
+      "id": "970",
+      "name": "Đồng Hòa",
+      "deanery": "Xóm Chiếu",
+      "address": "Ấp Đồng Hòa, Xã Cần Giờ, Thành phố Hồ Chí Minh (Ấp Đồng Hòa, xã Long Hòa, H. Cần Giờ)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-dong-hoa-970"
+    },
+    {
+      "id": "885",
+      "name": "Khánh Hội",
+      "deanery": "Xóm Chiếu",
+      "address": "136 Tôn Đản, Phường Tôn Đản, Thành phố Hồ Chí Minh (136 Tôn Đản, P.10, Q. 4)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-khanh-hoi-885"
+    },
+    {
+      "id": "886",
+      "name": "Mẫu Tâm",
+      "deanery": "Xóm Chiếu",
+      "address": "102 Phan Huy Thực, Phường Tân Hưng, Thành phố Hồ Chí Minh (102 Phan Huy Thực, P.Tân Kiểng, Q. 7)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-mau-tam-886"
+    },
+    {
+      "id": "888",
+      "name": "Môi Khôi",
+      "deanery": "Xóm Chiếu",
+      "address": "295 Huỳnh Tấn Phát, Phường Tân Thuận, Thành phố Hồ Chí Minh (295 Huỳnh Tấn Phát, P.Tân Thuận Đông, Q. 7)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-moi-khoi-888"
+    },
+    {
+      "id": "889",
+      "name": "Phú Xuân",
+      "deanery": "Xóm Chiếu",
+      "address": "6 K.2, Khu phố 6, Đường Huỳnh Tấn Phát, Xã Nhà Bè, TP. Hồ Chí Minh (6 K.2, KP.6, Huỳnh Tấn Phát, Huyện Nhà Bè)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-phu-xuan-889"
+    },
+    {
+      "id": "887",
+      "name": "Tắc Rỗi",
+      "deanery": "Xóm Chiếu",
+      "address": "Số 1, Đường số 1, Khu dân cư Tân Mỹ, Phường Tân Mỹ, TP. Hồ Chí Minh (Số 1, Đường số 1, Khu dân cư Tân Mỹ, P.Tân Phú, Q. 7)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tac-roi-887"
+    },
+    {
+      "id": "884",
+      "name": "Thánh Giuse",
+      "deanery": "Xóm Chiếu",
+      "address": "114B, Ấp Trần Hưng Đạo, Xã Bình Khánh, TP. Hồ Chí Minh (114B Ấp Trần Hưng Đạo, Xã Tam Thôn Hiệp, Huyện Cần Giờ)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thanh-giuse-884"
+    },
+    {
+      "id": "890",
+      "name": "Thuận Phát",
+      "deanery": "Xóm Chiếu",
+      "address": "253 Trần Xuân Soạn, Phường Tân Hưng, TP. Hồ Chí Minh (253 Trần Xuân Soạn, P.Tân Kiểng, Q. 7)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thuan-phat-890"
+    },
+    {
+      "id": "891",
+      "name": "Vĩnh Hội",
+      "deanery": "Xóm Chiếu",
+      "address": "158 Bến Vân Đồn, Phường Khánh Hội, TP. Hồ Chí Minh (158 Bến Vân Đồn, P.6, Q.4)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-vinh-hoi-891"
+    },
+    {
+      "id": "892",
+      "name": "Xóm Chiếu",
+      "deanery": "Xóm Chiếu",
+      "address": "92B/20 Bis Tôn Thất Thuyết, Phường Xóm Chiếu, TP. Hồ Chí Minh (92B/20 bis Tôn Thất Thuyết, P.16, Q.4)",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-xom-chieu-892"
+    },
+    {
+      "id": "926",
+      "name": "An Nhơn",
+      "deanery": "Xóm Mới",
+      "address": "153 Lê Hoàng Phái, Phường Gò Vấp, TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-an-nhon-926"
+    },
+    {
+      "id": "927",
+      "name": "Bắc Dũng",
+      "deanery": "Xóm Mới",
+      "address": "748/2 Thống Nhất, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-bac-dung-927"
+    },
+    {
+      "id": "928",
+      "name": "Đức Mẹ Hằng Cứu Giúp",
+      "deanery": "Xóm Mới",
+      "address": "730/29 Lê Đức Thọ, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-duc-me-hang-cuu-giup-928"
+    },
+    {
+      "id": "929",
+      "name": "Hà Đông",
+      "deanery": "Xóm Mới",
+      "address": "564 Thống Nhất, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ha-dong-929"
+    },
+    {
+      "id": "930",
+      "name": "Hà Nội",
+      "deanery": "Xóm Mới",
+      "address": "685 Thống Nhất, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-ha-noi-930"
+    },
+    {
+      "id": "931",
+      "name": "Hoàng Mai",
+      "deanery": "Xóm Mới",
+      "address": "18/368 Lê Đức Thọ, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hoang-mai-931"
+    },
+    {
+      "id": "932",
+      "name": "Hợp An",
+      "deanery": "Xóm Mới",
+      "address": "41/1 Phạm Văn Chiêu, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-hop-an-932"
+    },
+    {
+      "id": "940",
+      "name": "Lam Sơn",
+      "deanery": "Xóm Mới",
+      "address": "1294 Lê Đức Thọ, Phường An Hội Đông; TP. HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-lam-son-940"
+    },
+    {
+      "id": "933",
+      "name": "Lạng Sơn",
+      "deanery": "Xóm Mới",
+      "address": "1075 Lê Đức Thọ, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-lang-son-933"
+    },
+    {
+      "id": "934",
+      "name": "Nữ Vương Hòa Bình",
+      "deanery": "Xóm Mới",
+      "address": "1416 Lê Đức Thọ, Phường An Hội Tây; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-nu-vuong-hoa-binh-934"
+    },
+    {
+      "id": "935",
+      "name": "Tân Hưng",
+      "deanery": "Xóm Mới",
+      "address": "862/42 Lê Đức Thọ, Phương An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tan-hung-935"
+    },
+    {
+      "id": "937",
+      "name": "Thạch Đà",
+      "deanery": "Xóm Mới",
+      "address": "384 Phạm Văn Chiêu, Phường Thông Tây Hội; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thach-da-937"
+    },
+    {
+      "id": "936",
+      "name": "Thái Bình",
+      "deanery": "Xóm Mới",
+      "address": "751 Thống Nhất, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-thai-binh-936"
+    },
+    {
+      "id": "938",
+      "name": "Trung Bắc",
+      "deanery": "Xóm Mới",
+      "address": "884/1 Lê Đức Thọ, Phường An Hội Đông; TP.HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-trung-bac-938"
+    },
+    {
+      "id": "939",
+      "name": "Tử Đình",
+      "deanery": "Xóm Mới",
+      "address": "20/233A Thống Nhất, Phường An Hội Đông; TP. HCM",
+      "url": "https://tgpsaigon.net/gioi-thieu-giao-xu/giao-xu-tu-dinh-939"
+    }
+  ],
+  "assignment_sources": [
+    {
+      "year": 2024,
+      "url": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254"
+    },
+    {
+      "year": 2025,
+      "url": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636"
+    },
+    {
+      "year": 2026,
+      "url": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775"
+    }
+  ],
+  "unmatched_assignments": [
+    {
+      "name": "Cha Alphong Nguyễn Hoàng Ngọc Anh",
+      "year": 2024,
+      "role": "Phó xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254",
+      "old": "Nam Thái",
+      "new": "Vĩnh Hội",
+      "new_deanery": "Xóm Chiếu",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Vinhsơn Nguyễn Vũ Hiệp Hoàng",
+      "year": 2024,
+      "role": "Phó xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254",
+      "old": "Vĩnh Hội",
+      "new": "Nam Thái",
+      "new_deanery": "Chí Hòa",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Vinhsơn Vũ Đức Trọng",
+      "year": 2024,
+      "role": "Phó xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254",
+      "old": "Tân Đông",
+      "new": "Tân Phú",
+      "new_deanery": "Tân Sơn Nhì",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Giuse Đỗ Thiện Toàn",
+      "year": 2024,
+      "role": "Tân linh mục",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2024-75254",
+      "old": "",
+      "new": "Phú Hạnh",
+      "new_deanery": "Phú Nhuận",
+      "candidate_ids": [
+        "627",
+        "521"
+      ]
+    },
+    {
+      "name": "Cha Đaminh Vũ Đình Thái PSS",
+      "year": 2025,
+      "role": "Tĩnh dưỡng",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Nhân Hoà",
+      "new": "Tĩnh dưỡng",
+      "new_deanery": "",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Phanxicô Xaviê Đậu Nguyễn Hoàng Linh",
+      "year": 2025,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Nam Hoà",
+      "new": "Tân Hưng",
+      "new_deanery": "Hóc Môn",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Giuse Hồ Thứ PSS",
+      "year": 2025,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Đại chủng viện",
+      "new": "Nhân Hoà",
+      "new_deanery": "Tân Sơn Nhì",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Vinhsơn Đỗ Viết Khôi",
+      "year": 2025,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Quản nhiệm Châu Nam",
+      "new": "Hóc Môn",
+      "new_deanery": "",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Micae Đỗ Minh Khang",
+      "year": 2025,
+      "role": "Quản nhiệm",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Xóm Chiếu",
+      "new": "Đức Mẹ Hoà Bình",
+      "new_deanery": "Sài Gòn-Chợ Quán",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Phanxicô Xaviê Chu Gia Nghĩa",
+      "year": 2025,
+      "role": "Quản nhiệm",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Bà Điểm",
+      "new": "Vĩnh Lộc",
+      "new_deanery": "Tân Sơn Nhì",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Vinhsơn Mai Xuân Xinh",
+      "year": 2025,
+      "role": "Quản nhiệm",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Bình Thuận",
+      "new": "Hiển Linh",
+      "new_deanery": "Gia Định",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Anphongsô Lê Quốc Thắng",
+      "year": 2025,
+      "role": "Phó xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "An Nhơn",
+      "new": "Thủ Đức",
+      "new_deanery": "Thủ Đức",
+      "candidate_ids": []
+    },
+    {
+      "name": "Cha Tôma Aquinô Bùi Bá Toàn",
+      "year": 2025,
+      "role": "Phó xứ",
+      "source": "https://tgpsaigon.net/bai-viet/danh-sach-linh-muc-duoc-thuyen-chuyen-va-bo-nhiem-nam-2025-81636",
+      "old": "Thiên Ân",
+      "new": "Bình Thái",
+      "new_deanery": "Bình An",
+      "candidate_ids": []
+    },
+    {
+      "name": "Giuse PHẠM THANH BÌNH",
+      "year": 2026,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Bình Thọ",
+      "new": "Nam Thái",
+      "new_deanery": "Chí Hoà",
+      "candidate_ids": []
+    },
+    {
+      "name": "Phaolô NGUYỄN QUỐC HƯNG",
+      "year": 2026,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Đại Chủng viện",
+      "new": "Mỹ Hoà",
+      "new_deanery": "Thủ Thiêm",
+      "candidate_ids": [
+        "119",
+        "592"
+      ]
+    },
+    {
+      "name": "Đaminh NGUYỄN TRUNG KIÊN",
+      "year": 2026,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Trung Mỹ Tây",
+      "new": "Lạc Quang",
+      "new_deanery": "Hóc Môn",
+      "candidate_ids": [
+        "102",
+        "793"
+      ]
+    },
+    {
+      "name": "Vinhsơn NGUYỄN ĐỨC SINH",
+      "year": 2026,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Thánh Mẫu",
+      "new": "Xóm Lách",
+      "new_deanery": "Tân Định",
+      "candidate_ids": []
+    },
+    {
+      "name": "Micae PHẠM TRƯỜNG TRINH",
+      "year": 2026,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Thánh Phaolô 3",
+      "new": "Trung Mỹ Tây",
+      "new_deanery": "Hóc Môn",
+      "candidate_ids": []
+    },
+    {
+      "name": "Bartôlômêô NGUYỄN HOÀNG TÚ",
+      "year": 2026,
+      "role": "Chánh xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Thánh Giuse",
+      "new": "Hợp An",
+      "new_deanery": "Xóm Mới",
+      "candidate_ids": []
+    },
+    {
+      "name": "Phanxicô Xaviê PHAN MINH THUẬN",
+      "year": 2026,
+      "role": "Phó xứ",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Hà Đông",
+      "new": "Tân Phước",
+      "new_deanery": "Phú Thọ",
+      "candidate_ids": []
+    },
+    {
+      "name": "Đaminh NGUYỄN TRUNG KIÊN",
+      "year": 2026,
+      "role": "Tân linh mục",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "",
+      "new": "Thạch Đà",
+      "new_deanery": "Xóm Mới",
+      "candidate_ids": [
+        "102",
+        "793"
+      ]
+    },
+    {
+      "name": "Giuse PHẠM THANH TÀI",
+      "year": 2026,
+      "role": "Nhiệm vụ chuyên biệt",
+      "source": "https://tgpsaigon.net/bai-viet/thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "old": "Du học",
+      "new": "Đại Chủng viện",
+      "new_deanery": "",
+      "candidate_ids": [
+        "442",
+        "639"
+      ]
+    }
+  ],
+  "matched_assignments_count": 191,
+  "notices": [
+    {
+      "url": "https://tgpsaigon.net/bai-viet/thu-rao-cac-ung-vien-pho-te-tgp-sai-gon-nam-2027-94260",
+      "title": "Thư rao các ứng viên Phó tế TGP. Sài Gòn năm 2027"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/thong-bao-v-v-thuyen-chuyen-va-bo-nhiem-linh-muc-nam-2026-90775",
+      "title": "Thông báo V/v Thuyên chuyển và bổ nhiệm linh mục năm 2026"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-daminh-truong-kim-huong-qua-doi-93747",
+      "title": "Cáo phó: Linh mục Đaminh Trương Kim Hương qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-gioan-nguyen-nhu-yeng-qua-doi-93709",
+      "title": "Cáo phó: Linh mục Gioan Nguyễn Như Yêng qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-giuse-le-hoang-qua-doi-90865",
+      "title": "Cáo phó: Linh mục Giuse Lê Hoàng qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/thu-rao-cac-ung-vien-linh-muc-nam-2026-87994",
+      "title": "Thư rao các ứng viên linh mục năm 2026"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-anre-nguyen-van-hai-qua-doi-89101",
+      "title": "Cáo phó: Linh mục Anrê Nguyễn Văn Hai qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-phero-le-thanh-khoai-qua-doi-89091",
+      "title": "Cáo phó: Linh mục Phêrô Lê Thành Khoái qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-inhaxio-bui-si-duc-qua-doi-87871",
+      "title": "Cáo phó: Linh mục Inhaxiô Bùi Sĩ Đức qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-gioan-baotixita-huynh-van-hue-qua-doi-86158",
+      "title": "Cáo phó: Linh mục Gioan Baotixita Huỳnh Văn Huệ qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-aloisio-le-van-lieu-qua-doi-85994",
+      "title": "Cáo phó: Linh mục Aloisiô Lê Văn Liêu qua đời"
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-giuse-maria-tran-chi-nguyen-qua-doi-85641",
+      "title": "Cáo phó: Linh mục Giuse Maria Trần Chí Nguyện qua đời"
+    }
+  ],
+  "obituary_review": [
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-inhaxio-bui-si-duc-qua-doi-87871",
+      "title": "Cáo phó: Linh mục Inhaxiô Bùi Sĩ Đức qua đời",
+      "candidates": []
+    },
+    {
+      "url": "https://tgpsaigon.net/bai-viet/cao-pho-linh-muc-giuse-maria-tran-chi-nguyen-qua-doi-85641",
+      "title": "Cáo phó: Linh mục Giuse Maria Trần Chí Nguyện qua đời",
+      "candidates": []
+    }
+  ],
+  "source_notes": "Chỉ đối chiếu duy nhất theo tên chuẩn hóa; hồ sơ trùng tên và khác nguồn cần duyệt. Không coi nhiệm sở cũ là hiện tại."
+}

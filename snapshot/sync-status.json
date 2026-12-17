@@ -1,1 +1,93 @@
-{"version":6,"last":{"notices":{"mode":"notices","checked":12,"updated":0,"at":"2026-12-17T00:38:28.192Z","ok":true},"directory":{"mode":"directory","checked":128,"updated":0,"at":"2026-12-17T00:38:34.907Z","ok":true},"details":{"mode":"details","checked":12,"updated":0,"at":"2026-12-17T00:38:43.456Z","ok":true}},"cursor":12,"lastFullDirectory":null,"scan":{"next":5,"last":22},"review":[],"journal":[{"mode":"notices","at":"2026-12-17T00:37:11.505Z","ok":false,"error":"Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error compatibility flag."},{"mode":"directory","at":"2026-12-17T00:37:15.550Z","ok":false,"error":"Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error compatibility flag."},{"mode":"details","at":"2026-12-17T00:37:21.202Z","ok":false,"error":"Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error compatibility flag."},{"mode":"notices","checked":12,"updated":0,"at":"2026-12-17T00:38:28.192Z","ok":true},{"mode":"directory","checked":128,"updated":0,"at":"2026-12-17T00:38:34.907Z","ok":true},{"mode":"details","checked":12,"updated":0,"at":"2026-12-17T00:38:43.456Z","ok":true}],"profiles":689}
+{
+  "version": 7,
+  "last": {
+    "notices": {
+      "mode": "notices",
+      "checked": 12,
+      "updated": 0,
+      "at": "2026-12-17T05:56:26.049Z",
+      "ok": true
+    },
+    "directory": {
+      "mode": "directory",
+      "checked": 689,
+      "updated": 0,
+      "at": "2026-12-17T05:56:42.496Z",
+      "ok": true
+    },
+    "details": {
+      "mode": "details",
+      "checked": 12,
+      "updated": 0,
+      "at": "2026-12-17T05:56:42.496Z",
+      "ok": true
+    }
+  },
+  "cursor": 24,
+  "lastFullDirectory": "2026-12-17T05:56:40.942Z",
+  "scan": null,
+  "review": [],
+  "journal": [
+    {
+      "mode": "notices",
+      "at": "2026-12-17T00:37:11.505Z",
+      "ok": false,
+      "error": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error compatibility flag."
+    },
+    {
+      "mode": "directory",
+      "at": "2026-12-17T00:37:15.550Z",
+      "ok": false,
+      "error": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error compatibility flag."
+    },
+    {
+      "mode": "details",
+      "at": "2026-12-17T00:37:21.202Z",
+      "ok": false,
+      "error": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fetch_redirect_error compatibility flag."
+    },
+    {
+      "mode": "notices",
+      "checked": 12,
+      "updated": 0,
+      "at": "2026-12-17T00:38:28.192Z",
+      "ok": true
+    },
+    {
+      "mode": "directory",
+      "checked": 128,
+      "updated": 0,
+      "at": "2026-12-17T00:38:34.907Z",
+      "ok": true
+    },
+    {
+      "mode": "details",
+      "checked": 12,
+      "updated": 0,
+      "at": "2026-12-17T00:38:43.456Z",
+      "ok": true
+    },
+    {
+      "mode": "notices",
+      "checked": 12,
+      "updated": 0,
+      "at": "2026-12-17T05:56:26.049Z",
+      "ok": true
+    },
+    {
+      "mode": "directory",
+      "checked": 689,
+      "updated": 0,
+      "at": "2026-12-17T05:56:42.496Z",
+      "ok": true
+    },
+    {
+      "mode": "details",
+      "checked": 12,
+      "updated": 0,
+      "at": "2026-12-17T05:56:42.496Z",
+      "ok": true
+    }
+  ],
+  "profiles": 689
+}
