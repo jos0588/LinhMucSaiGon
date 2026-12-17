@@ -19,7 +19,11 @@ assert(recentOrder(b,a)<0);assert(recentOrder(a,c)<0);assert(recentOrder(c,d)<0)
 navigate(()=>{$('#year').value='2022';page=1;render()});
 assert(navDepth===1);assert(filtered().every(p=>p.ordination_year===2022));
 const example=priests.find(p=>p.id==='804');
-assert(cardPlace(example)==='Hà Đông (Xóm Mới)');
+assert(cardPlace(example)==='Hà Đông (Xóm Mới) 2026');
+assert(cardPlace(priests.find(p=>p.id==='786'))==='Hạnh Thông Tây (Gò Vấp) 2026');
+assert(cardPlace(priests.find(p=>p.id==='791'))==='Chánh Tòa (Sài Gòn - Chợ Quán) 2026');
+assert(parishStartYear({parish:'A',ordination_year:2026,assignments:[{year:2026,old:'A',new:'A'},{year:2024,old:'B',new:'A'}]})===2024);
+assert(parishStartYear({parish:'A',assignments:[{year:2026,new:'A'}]})==='');
 assert(cardYears(example)==='SN —. LM 2026');
 assert(cardYears({birth_year:1986,ordination_year:2026})==='SN 1986 ('+(yearNow-1986)+'t). LM 2026');
 assert(ageYears({birth_year:1986,birth_date:'1986-12-20'},new Date(2026,11,17))===39);
