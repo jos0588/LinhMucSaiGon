@@ -1,6 +1,6 @@
 import json,re,sqlite3,datetime, pathlib
 root=pathlib.Path(__file__).resolve().parents[1]
-d=json.loads((root/'public/data.json').read_text());e=json.loads((root/'public/extra.json').read_text())
+d=json.loads((root/'snapshot/data.json').read_text());e=json.loads((root/'snapshot/extra.json').read_text())
 p=d['priests'];assert len(p)==689,'Expected initial snapshot of 689'
 assert len({x['id'] for x in p})==len(p)
 assert all(x['id'].isdigit() and x['name'].startswith('Linh mục ') and x['source'].startswith('https://tgpsaigon.net/') for x in p)

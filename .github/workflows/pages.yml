@@ -1,0 +1,55 @@
+name: SMART PAGES / MANUAL SYNC
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      sync:
+        description: 'Kiểm tra nguồn và cập nhật danh bạ (bỏ chọn để chỉ phát hành)'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: linhmuc-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Manual source sync
+        if: github.event_name == 'workflow_dispatch' && inputs.sync
+        run: node scripts/manual-sync.mjs
+      - run: npm test
+      - run: python3 scripts/build-pages.py
+      - name: Save verified data
+        if: github.event_name == 'workflow_dispatch' && inputs.sync
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data.json public/extra.json snapshot/sync-status.json snapshot/portrait-manifest.json snapshot/portraits
+          if ! git diff --cached --quiet; then
+            git commit -m 'MANUAL SYNC: verified source update'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4

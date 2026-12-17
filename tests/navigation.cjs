@@ -6,7 +6,7 @@ const events={},entries=[null];let i=0;
 const window={scrollY:0,addEventListener:(k,f)=>events[k]=f,scrollTo:({top})=>window.scrollY=top,location:{assign(url){this.assigned=url}}};
 const history={get state(){return entries[i]},get length(){return entries.length},replaceState(s){entries[i]=JSON.parse(JSON.stringify(s))},pushState(s){entries.splice(i+1);entries.push(JSON.parse(JSON.stringify(s)));i++},back(){if(i){i--;events.popstate({state:entries[i]})}},forward(){if(i<entries.length-1){i++;events.popstate({state:entries[i]})}}};
 const document={querySelector:get,querySelectorAll:()=>[],addEventListener(){}};
-const data=JSON.parse(fs.readFileSync('public/data.json','utf8')),extra=JSON.parse(fs.readFileSync('public/extra.json','utf8'));
+const data=JSON.parse(fs.readFileSync('snapshot/data.json','utf8')),extra=JSON.parse(fs.readFileSync('snapshot/extra.json','utf8'));
 const context=vm.createContext({console,window,history,document,navigator:{onLine:true},localStorage:{getItem(){return null}},fetch:()=>new Promise(()=>{}),requestAnimationFrame:f=>f(),setTimeout,clearTimeout,URL,data,testExtra:extra,assert});
 vm.runInContext(fs.readFileSync('public/app.js','utf8'),context);
 vm.runInContext(`
