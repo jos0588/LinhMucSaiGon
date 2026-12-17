@@ -1,0 +1,25 @@
+name: Verify app
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm test
+      - name: Verify archived image hashes
+        run: |
+          python3 - <<'PY'
+          import json, hashlib, pathlib
+          manifest=json.load(open('snapshot/portrait-manifest.json'))
+          assert len(manifest)==646
+          for i,mime,sha,n in manifest:
+              b=pathlib.Path('snapshot/portraits',str(i)).read_bytes()
+              assert len(b)==n and hashlib.sha256(b).hexdigest()==sha
+          print('PASS: 646 portrait hashes')
+          PY
